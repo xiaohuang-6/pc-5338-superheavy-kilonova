@@ -1,0 +1,75 @@
+{
+  "file_count": 17,
+  "files": {
+    "LICENSE": {
+      "bytes": 676,
+      "sha256": "ef336c922a6cf7321a54f77f43b21ab44b71c44a4aaaaad4225e8686102ea29d"
+    },
+    "README.md": {
+      "bytes": 3653,
+      "sha256": "26b09c4cfc3ff550d39c6cb68c8692e5f792bd00717c35b30d5fa588a537ded6"
+    },
+    "data/analytic_identifiability.json": {
+      "bytes": 17635,
+      "sha256": "9091e0892c8ceb42eaf14c65ceef424acdb36b2a04e57fd07e3eabdfe0d9e401"
+    },
+    "data/nuclear_table_audit.json": {
+      "bytes": 22373,
+      "sha256": "dfb091e32ac5cc38f7af44cf6aa3cce4872a3aa9160fd71987fad87c173c7fe8"
+    },
+    "data/relativistic_she_opacity.json": {
+      "bytes": 10801,
+      "sha256": "0a0c132bae00ef32bfa3a42888048fb9f817c4a6c8191b7000ef9de5c1e8c724"
+    },
+    "data/rt_fisher_bayesian.json": {
+      "bytes": 16893,
+      "sha256": "55ee16d4015e45cd09c3d5998e5233482d6e0e23102ebf604eb3fca5302a80fc"
+    },
+    "data/tamper_results.json": {
+      "bytes": 2473,
+      "sha256": "87ea93d60e42fe804b88f424744a6d087cfe860f8bbd085fae8e9ebd8517c046"
+    },
+    "log.md": {
+      "bytes": 3027,
+      "sha256": "e743e3dd0cf50189c32e3483b6c778a073e2ffb62a0465aafed9e5b304329a76"
+    },
+    "proof.md": {
+      "bytes": 24202,
+      "sha256": "fdf2cc627eca86cbe16527392304309e5b0548e5057090e48460ad2af7882eb9"
+    },
+    "submission/audit_she_nuclear_tables.py": {
+      "bytes": 33469,
+      "sha256": "de274216328024aaf9af0f6d472b831fcf303b9b4182c1d853aba768b64005a6"
+    },
+    "submission/build_manifest.py": {
+      "bytes": 1241,
+      "sha256": "a6351ce272075ea475df90ae96857fb7eb1055a1d6de1b0babdeea7764453057"
+    },
+    "submission/derive_analytic_identifiability.py": {
+      "bytes": 17866,
+      "sha256": "228f7dc2d062d31db7da4b05de1f2828664dd2e7d3a8f3cde045dd8fb8f3ff21"
+    },
+    "submission/kilonova_rt_fisher_bayesian.py": {
+      "bytes": 28664,
+      "sha256": "b26381cc1d82abb7d2402c658c68b0e5e33c64e9d5a7ad870dd63c18df5dea41"
+    },
+    "submission/relativistic_she_opacity_analysis.py": {
+      "bytes": 12753,
+      "sha256": "7a5f9134c93f61b0c58adadfb2a0de564f9e69c634e7052a288adeccc190b44b"
+    },
+    "submission/tamper_suite.py": {
+      "bytes": 9597,
+      "sha256": "b8b8b20bd2a3d2a9d46006a8b533795ed8e19a062a5790ca2d1406e523c440ab"
+    },
+    "trace/events.jsonl": {
+      "bytes": 3764,
+      "sha256": "5fb81eda826c18d89abd83967fa45be9c62057ab48e597e9524762ab8fb7965b"
+    },
+    "verify.sh": {
+      "bytes": 1264,
+      "sha256": "417d5c21ccc2acffe41eaf24e439960800a42b7c78c4f0689081f1bd0b724b9f"
+    }
+  },
+  "problem": "PC-005338",
+  "schema": "pc-manifest/1"
+}

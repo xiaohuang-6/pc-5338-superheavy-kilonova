@@ -1,0 +1,98 @@
+{
+  "baseline_pass": true,
+  "rejected": 18,
+  "results": [
+    {
+      "reason": "X_HFB_7p5h mismatch",
+      "rejected": true,
+      "test": "corrupt_X_HFB_7p5h"
+    },
+    {
+      "reason": "Q_HFB_7p5h fission fraction invalid",
+      "rejected": true,
+      "test": "corrupt_fission_fraction"
+    },
+    {
+      "reason": "275Rf effective half-life anomaly missing",
+      "rejected": true,
+      "test": "mask_275Rf_hl_anomaly"
+    },
+    {
+      "reason": "mass renorm HFB/FRDM ratio wrong",
+      "rejected": true,
+      "test": "corrupt_mass_renorm_ratio"
+    },
+    {
+      "reason": "2503.15084 U/Ac 100x mismatch missing",
+      "rejected": true,
+      "test": "mask_2503_100x_U_typo"
+    },
+    {
+      "reason": "1804.08244 Db I level 34 typo check failed",
+      "rejected": true,
+      "test": "mask_1804_Db_typo"
+    },
+    {
+      "reason": "1902.06819 Hs I mismatch check failed",
+      "rejected": true,
+      "test": "mask_1902_Hs_mismatch"
+    },
+    {
+      "reason": "nuclear summary_checks failed",
+      "rejected": true,
+      "test": "mask_2503_exp_sign"
+    },
+    {
+      "reason": "sympy proof check failed",
+      "rejected": true,
+      "test": "fail_sympy_proof"
+    },
+    {
+      "reason": "null vector corrupted",
+      "rejected": true,
+      "test": "flip_null_vector_sign"
+    },
+    {
+      "reason": "kappa cancellation value corrupted",
+      "rejected": true,
+      "test": "corrupt_kappa_cancel"
+    },
+    {
+      "reason": "thermalization out of (0,1]",
+      "rejected": true,
+      "test": "unphysical_therm_gt_1"
+    },
+    {
+      "reason": "Rf IV / Hf IV p spin-orbit ratio too low",
+      "rejected": true,
+      "test": "mask_RfIV_SO_enhancement"
+    },
+    {
+      "reason": "Rf IV 7s-6d inversion sign/magnitude corrupted",
+      "rejected": true,
+      "test": "invert_RfIV_7s_6d_order"
+    },
+    {
+      "reason": "early-time Saha ionization trend inverted",
+      "rejected": true,
+      "test": "invert_Saha_trend"
+    },
+    {
+      "reason": "non-PSD correlation matrix in B1_free_Mvk_1D_bol",
+      "rejected": true,
+      "test": "non_PSD_fisher_corr"
+    },
+    {
+      "reason": "marg SNR exceeds fixed SNR in C1_2comp_early_0p1d_grizJHK_0p10mag",
+      "rejected": true,
+      "test": "snr_marg_gt_fixed"
+    },
+    {
+      "reason": "null rescaling residual exploded",
+      "rejected": true,
+      "test": "explode_null_rescaling"
+    }
+  ],
+  "schema": "pc-5338-tamper-results/1",
+  "total_tests": 18
+}

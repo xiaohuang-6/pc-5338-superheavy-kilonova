@@ -1,0 +1,356 @@
+{
+  "early_time_saha_Rf_M005_v01": [
+    {
+      "T_K": 20000.0,
+      "frac_I": 0.0,
+      "frac_II": 0.0,
+      "frac_III": 0.0,
+      "frac_IV": 0.0199,
+      "frac_V_plus": 0.9801,
+      "mean_stage_charge": 3.98,
+      "rho_g_cm3": 1.366e-10,
+      "t_d": 0.1
+    },
+    {
+      "T_K": 15000.0,
+      "frac_I": 0.0,
+      "frac_II": 0.0,
+      "frac_III": 0.0203,
+      "frac_IV": 0.9014,
+      "frac_V_plus": 0.0783,
+      "mean_stage_charge": 3.058,
+      "rho_g_cm3": 1.366e-10,
+      "t_d": 0.1
+    },
+    {
+      "T_K": 12000.0,
+      "frac_I": 0.0,
+      "frac_II": 0.0,
+      "frac_III": 0.2616,
+      "frac_IV": 0.7375,
+      "frac_V_plus": 0.0009,
+      "mean_stage_charge": 2.739,
+      "rho_g_cm3": 1.707e-11,
+      "t_d": 0.2
+    },
+    {
+      "T_K": 10000.0,
+      "frac_I": 0.0,
+      "frac_II": 0.0002,
+      "frac_III": 0.9137,
+      "frac_IV": 0.0862,
+      "frac_V_plus": 0.0,
+      "mean_stage_charge": 2.086,
+      "rho_g_cm3": 5.059e-12,
+      "t_d": 0.3
+    },
+    {
+      "T_K": 7500.0,
+      "frac_I": 0.0,
+      "frac_II": 0.015,
+      "frac_III": 0.985,
+      "frac_IV": 0.0,
+      "frac_V_plus": 0.0,
+      "mean_stage_charge": 1.985,
+      "rho_g_cm3": 1.093e-12,
+      "t_d": 0.5
+    },
+    {
+      "T_K": 5000.0,
+      "frac_I": 0.0,
+      "frac_II": 0.9919,
+      "frac_III": 0.0081,
+      "frac_IV": 0.0,
+      "frac_V_plus": 0.0,
+      "mean_stage_charge": 1.008,
+      "rho_g_cm3": 1.366e-13,
+      "t_d": 1.0
+    }
+  ],
+  "opacity_bracket_and_mixing": {
+    "deprince_2412_16688_nonlinearity_warning": {
+      "dyn_ejecta_HFR_cm2_g": 5.42,
+      "dyn_ejecta_Just22a_param_cm2_g": 2.87,
+      "full_ejecta_mass_weighted_single_el_cm2_g": 0.11,
+      "full_ejecta_true_HFR_Planck_cm2_g": 1.13,
+      "note": "In Sobolev expansion opacity (1 - exp(-tau_l)), summing single-element Planck means underestimates mixture opacity by ~10.3x; line-binned opacities are linear in n_l but ignore overlapping saturation.",
+      "ratio_dyn_HFR_over_param": 1.889,
+      "ratio_true_over_naive": 10.27
+    },
+    "linear_mixing_bracket": [
+      {
+        "X_SHE": 0.03,
+        "delta_kappa_over_base_pct": -2.85,
+        "delta_td_pct": -1.435,
+        "kappa_SHE_cm2_g": 0.5,
+        "kappa_base_cm2_g": 10.0,
+        "kappa_eff_linear_cm2_g": 9.715,
+        "proxy": "3d_proxy_2304_02125",
+        "scenario": "HFB_single_traj_7p5h_2304"
+      },
+      {
+        "X_SHE": 0.03,
+        "delta_kappa_over_base_pct": -2.1,
+        "delta_td_pct": -1.056,
+        "kappa_SHE_cm2_g": 3.0,
+        "kappa_base_cm2_g": 10.0,
+        "kappa_eff_linear_cm2_g": 9.79,
+        "proxy": "heavy_5d_Deprince2024",
+        "scenario": "HFB_single_traj_7p5h_2304"
+      },
+      {
+        "X_SHE": 0.03,
+        "delta_kappa_over_base_pct": 0.0,
+        "delta_td_pct": 0.0,
+        "kappa_SHE_cm2_g": 10.0,
+        "kappa_base_cm2_g": 10.0,
+        "kappa_eff_linear_cm2_g": 10.0,
+        "proxy": "mod_rel_6d_bracket",
+        "scenario": "HFB_single_traj_7p5h_2304"
+      },
+      {
+        "X_SHE": 0.03,
+        "delta_kappa_over_base_pct": 6.0,
+        "delta_td_pct": 2.956,
+        "kappa_SHE_cm2_g": 30.0,
+        "kappa_base_cm2_g": 10.0,
+        "kappa_eff_linear_cm2_g": 10.6,
+        "proxy": "actinide_like_upper",
+        "scenario": "HFB_single_traj_7p5h_2304"
+      },
+      {
+        "X_SHE": 0.003,
+        "delta_kappa_over_base_pct": -0.27,
+        "delta_td_pct": -0.135,
+        "kappa_SHE_cm2_g": 0.5,
+        "kappa_base_cm2_g": 5.0,
+        "kappa_eff_linear_cm2_g": 4.9865,
+        "proxy": "3d_proxy_2304_02125",
+        "scenario": "HFB27_GRMHD_ensemble_2611"
+      },
+      {
+        "X_SHE": 0.003,
+        "delta_kappa_over_base_pct": -0.12,
+        "delta_td_pct": -0.06,
+        "kappa_SHE_cm2_g": 3.0,
+        "kappa_base_cm2_g": 5.0,
+        "kappa_eff_linear_cm2_g": 4.994,
+        "proxy": "heavy_5d_Deprince2024",
+        "scenario": "HFB27_GRMHD_ensemble_2611"
+      },
+      {
+        "X_SHE": 0.003,
+        "delta_kappa_over_base_pct": 0.3,
+        "delta_td_pct": 0.15,
+        "kappa_SHE_cm2_g": 10.0,
+        "kappa_base_cm2_g": 5.0,
+        "kappa_eff_linear_cm2_g": 5.015,
+        "proxy": "mod_rel_6d_bracket",
+        "scenario": "HFB27_GRMHD_ensemble_2611"
+      },
+      {
+        "X_SHE": 0.003,
+        "delta_kappa_over_base_pct": 1.5,
+        "delta_td_pct": 0.747,
+        "kappa_SHE_cm2_g": 30.0,
+        "kappa_base_cm2_g": 5.0,
+        "kappa_eff_linear_cm2_g": 5.075,
+        "proxy": "actinide_like_upper",
+        "scenario": "HFB27_GRMHD_ensemble_2611"
+      },
+      {
+        "X_SHE": 0.0001,
+        "delta_kappa_over_base_pct": -0.009,
+        "delta_td_pct": -0.005,
+        "kappa_SHE_cm2_g": 0.5,
+        "kappa_base_cm2_g": 5.0,
+        "kappa_eff_linear_cm2_g": 4.9996,
+        "proxy": "3d_proxy_2304_02125",
+        "scenario": "HFB31_GRMHD_ensemble_2611"
+      },
+      {
+        "X_SHE": 0.0001,
+        "delta_kappa_over_base_pct": -0.004,
+        "delta_td_pct": -0.002,
+        "kappa_SHE_cm2_g": 3.0,
+        "kappa_base_cm2_g": 5.0,
+        "kappa_eff_linear_cm2_g": 4.9998,
+        "proxy": "heavy_5d_Deprince2024",
+        "scenario": "HFB31_GRMHD_ensemble_2611"
+      },
+      {
+        "X_SHE": 0.0001,
+        "delta_kappa_over_base_pct": 0.01,
+        "delta_td_pct": 0.005,
+        "kappa_SHE_cm2_g": 10.0,
+        "kappa_base_cm2_g": 5.0,
+        "kappa_eff_linear_cm2_g": 5.0005,
+        "proxy": "mod_rel_6d_bracket",
+        "scenario": "HFB31_GRMHD_ensemble_2611"
+      },
+      {
+        "X_SHE": 0.0001,
+        "delta_kappa_over_base_pct": 0.05,
+        "delta_td_pct": 0.025,
+        "kappa_SHE_cm2_g": 30.0,
+        "kappa_base_cm2_g": 5.0,
+        "kappa_eff_linear_cm2_g": 5.0025,
+        "proxy": "actinide_like_upper",
+        "scenario": "HFB31_GRMHD_ensemble_2611"
+      }
+    ],
+    "physical_conclusion": "Even at X_SHE = 0.030 (optimistic single trajectory), changing kappa_SHE across the full 0.5-30 cm^2/g bracket moves linear-mixed kappa_eff only from 9.72 to 10.60 cm^2/g (+9.1%) in a lanthanide/actinide-saturated baseline (kappa_base = 10 cm^2/g), because the lanthanides (X=0.10) and actinides (X=0.18) dominate opacity. HOWEVER, if 3d-to-6d replacement happens by redistributing mass OUT of lanthanides/actinides (as in 2304.02125 Fig. 4 renormalization!), the 3d proxy artificially lowers kappa_eff far more than relativistic 6d/7p Rf-Mt ions warrant."
+  },
+  "schema": "pc-5338-relativistic-she-opacity/1",
+  "she_vs_5d_lowest_odd_states": [
+    {
+      "E_odd1_5d_cm1": 10508.88,
+      "E_odd1_5d_eV": 1.30294,
+      "E_odd1_she_cm1": 2737,
+      "E_odd1_she_eV": 0.339345,
+      "Z_5d": 72,
+      "Z_she": 104,
+      "config_5d": "5d 6s^2 6p 1D^o_2",
+      "config_she": "7s^2 7p 6d 3F^o_2",
+      "el_5d": "Hf I",
+      "el_she": "Rf I",
+      "lambda_odd1_5d_nm": 951.576,
+      "lambda_odd1_she_nm": 3653.64,
+      "redshift_ratio_E5d_over_Eshe": 3.83956,
+      "source": "2109.13716 Tables I-II"
+    },
+    {
+      "E_odd1_5d_cm1": 28068.79,
+      "E_odd1_5d_eV": 3.48009,
+      "E_odd1_she_cm1": 19050,
+      "E_odd1_she_eV": 2.3619,
+      "Z_5d": 72,
+      "Z_she": 104,
+      "config_5d": "5d 6s 6p 4F^o_{3/2}",
+      "config_she": "7s^2 7p 2P^o_{1/2}",
+      "el_5d": "Hf II",
+      "el_she": "Rf II",
+      "lambda_odd1_5d_nm": 356.268,
+      "lambda_odd1_she_nm": 524.934,
+      "redshift_ratio_E5d_over_Eshe": 1.47343,
+      "source": "2109.13716 Tables I-II"
+    },
+    {
+      "E_odd1_5d_cm1": 67039,
+      "E_odd1_5d_eV": 8.31178,
+      "E_odd1_she_cm1": 50770,
+      "E_odd1_she_eV": 6.29468,
+      "Z_5d": 72,
+      "Z_she": 104,
+      "config_5d": "4f^14 6p 2P^o_{1/2}",
+      "config_she": "5f^14 7p 2P^o_{1/2}",
+      "el_5d": "Hf IV",
+      "el_she": "Rf IV",
+      "lambda_odd1_5d_nm": 149.167,
+      "lambda_odd1_she_nm": 196.967,
+      "redshift_ratio_E5d_over_Eshe": 1.32045,
+      "source": "2109.13716 Tables I-II"
+    },
+    {
+      "E_odd1_5d_cm1": 17385,
+      "E_odd1_5d_eV": 2.15547,
+      "E_odd1_she_cm1": 6591,
+      "E_odd1_she_eV": 0.81718,
+      "Z_5d": 73,
+      "Z_she": 105,
+      "config_5d": "5d^3 6s 6p 6G^o_{3/2}",
+      "config_she": "6d^2 7s^2 7p 2F^o_{5/2}",
+      "el_5d": "Ta I",
+      "el_she": "Db I",
+      "lambda_odd1_5d_nm": 575.209,
+      "lambda_odd1_she_nm": 1517.22,
+      "redshift_ratio_E5d_over_Eshe": 2.63769,
+      "source": "1804.08244 Tables I-II"
+    },
+    {
+      "E_odd1_5d_cm1": null,
+      "E_odd1_she_cm1": 14717,
+      "E_odd1_she_eV": 1.82468,
+      "Z_5d": 74,
+      "Z_she": 106,
+      "config_5d": "6s->6p dominated (text)",
+      "config_she": "6d^3 7s^2 7p 1_2^o",
+      "el_5d": "W I",
+      "el_she": "Sg I",
+      "lambda_odd1_she_nm": 679.486,
+      "source": "1902.06819 Table I"
+    },
+    {
+      "E_odd1_5d_cm1": 18950,
+      "E_odd1_5d_eV": 2.3495,
+      "E_odd1_she_cm1": 12792,
+      "E_odd1_she_eV": 1.58601,
+      "Z_5d": 75,
+      "Z_she": 107,
+      "config_5d": "5d->6p (NIST, line 344)",
+      "config_she": "6d^4 7s^2 7p 2S^o_{1/2}",
+      "el_5d": "Re I",
+      "el_she": "Bh I",
+      "lambda_odd1_5d_nm": 527.704,
+      "lambda_odd1_she_nm": 781.739,
+      "redshift_ratio_E5d_over_Eshe": 1.48139,
+      "source": "1902.06819 Table I & line 344"
+    },
+    {
+      "E_odd1_5d_cm1": 22615.69,
+      "E_odd1_5d_eV": 2.80399,
+      "E_odd1_she_cm1": 13093,
+      "E_odd1_she_eV": 1.62333,
+      "Z_5d": 76,
+      "Z_she": 108,
+      "config_5d": "5d->6p (NIST, line 352)",
+      "config_she": "6d^5 7s^2 7p 1_2^o",
+      "el_5d": "Os I",
+      "el_she": "Hs I",
+      "lambda_odd1_5d_nm": 442.171,
+      "lambda_odd1_she_nm": 763.767,
+      "redshift_ratio_E5d_over_Eshe": 1.72731,
+      "source": "1902.06819 Table II & line 352"
+    },
+    {
+      "E_odd1_5d_cm1": null,
+      "E_odd1_she_cm1": 21879,
+      "E_odd1_she_eV": 2.71265,
+      "Z_5d": 77,
+      "Z_she": 109,
+      "config_5d": "5d->6p/6s->6p",
+      "config_she": "6d^6 7s^2 7p 1_{7/2}^o",
+      "el_5d": "Ir I",
+      "el_she": "Mt I",
+      "lambda_odd1_she_nm": 457.059,
+      "source": "1902.06819 Table II"
+    }
+  ],
+  "spin_orbit_and_inversion": {
+    "ratios": {
+      "HfIV_6p_SO_eV": 1.1871,
+      "RfII_over_HfII_d_SO_ratio": 2.3029,
+      "RfIV_7p_SO_eV": 3.0933,
+      "RfIV_7s_6d_inversion_cm1": -22272,
+      "RfIV_7s_6d_inversion_eV": -2.7614,
+      "RfIV_over_HfIV_d_SO_ratio": 2.0603,
+      "RfIV_over_HfIV_p_SO_ratio": 2.6056
+    },
+    "splittings_cm1": {
+      "HfII_5d_2D": 3050.88,
+      "HfIV_5d_2D": 4692,
+      "HfIV_6p_2P": 9575,
+      "HfIV_6s_minus_5d32_cm1": 18380,
+      "RfII_6d_2D": 7026,
+      "RfII_7p_2P": 14571,
+      "RfIV_6d_2D": 9667,
+      "RfIV_7p_2P": 24949,
+      "RfIV_7s_minus_6d32_cm1": -3892
+    }
+  },
+  "verbatim_ips_eV": {
+    "Db_I_1804_08244_CIPT": 7.0339955,
+    "Rf_III_2109_13716_CI+SD": 23.850468,
+    "Rf_IV_2109_13716_CI+SD": 31.913037
+  }
+}

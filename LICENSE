@@ -1,0 +1,6 @@
+Licensing for PC-005338 ("Observational separability of early-time superheavy-element heating in kilonova light curves") materials:
+
+- Code (submission/*.py, verify.sh): Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+- Prose, derivations, tables, and derived data (README.md, proof.md, log.md, data/*.json, check_output.txt, trace/events.jsonl): Creative Commons Attribution 4.0 International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
+
+Copyright 2026 Xiao Huang (xiaohuang-6). No third-party copyrighted manuscripts or arXiv source tarballs are redistributed in this repository; all external references are cited by arXiv identifier and DOI.
