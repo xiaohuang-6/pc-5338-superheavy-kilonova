@@ -2,7 +2,8 @@
 """
 Relativistic atomic-structure and LTE Saha ionization analysis for transactinide
 elements (Z = 104-109: Rf, Db, Sg, Bh, Hs, Mt) versus 5d homologues (Hf-Ir)
-and the 3d proxy (Sc-Ni) used in Holmbeck et al. (2023, arXiv:2304.02125).
+and comparison notes versus the 3d proxy (Z=21-28, not directly tabulated here)
+used in Holmbeck et al. (2023, arXiv:2304.02125).
 
 All energy levels and ionization potentials are transcribed verbatim from:
   - 2109.13716 (Allehabi, Dzuba & Flambaum 2021; Tables I-II, line 510)
@@ -189,9 +190,11 @@ def opacity_bracket_analysis() -> dict:
             "Even at X_SHE = 0.030 (optimistic single trajectory), changing kappa_SHE across the full "
             "0.5-30 cm^2/g bracket moves linear-mixed kappa_eff only from 9.72 to 10.60 cm^2/g (+9.1%) "
             "in a lanthanide/actinide-saturated baseline (kappa_base = 10 cm^2/g), because the lanthanides "
-            "(X=0.10) and actinides (X=0.18) dominate opacity. HOWEVER, if 3d-to-6d replacement happens "
-            "by redistributing mass OUT of lanthanides/actinides (as in 2304.02125 Fig. 4 renormalization!), "
-            "the 3d proxy artificially lowers kappa_eff far more than relativistic 6d/7p Rf-Mt ions warrant."
+            "(X=0.10) and actinides (X=0.18) dominate opacity. HOWEVER, if mass is redistributed "
+            "OUT of lanthanides/actinides into a low-opacity proxy (as in 2304.02125 Fig. 4 renormalization "
+            "with kappa_proxy = 0.5 cm^2/g), that proxy lowers kappa_eff strongly; confirming whether the "
+            "specific 3d elements (Z=21-28) underestimate Z>=104 opacity requires a direct Z=21-28 "
+            "level/opacity comparison not performed here."
         ),
     }
 

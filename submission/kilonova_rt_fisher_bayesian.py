@@ -638,8 +638,20 @@ def _run_sweep(
     priors_D = {"theta_deg": 15.0, "phi_3d_amp": 0.35, "k_she_shift": 0.35, "E_shock": 3e47, "q0": 0.3, "delta": 0.1}
     keys_D = ["A_she", "M_r", "v_r", "k_r", "M_b", "v_b", "k_b", "E_shock", "theta_deg", "phi_3d_amp", "k_she_shift", "q0", "delta"]
     h0_D = ["M_r", "v_r", "k_r", "M_b", "v_b", "k_b", "E_shock", "theta_deg", "phi_3d_amp", "q0", "delta"]
+    # Benchmark heating amplitudes:
+    # A_she = 0.35 => generic illustrative +35% sub-2x sensitivity (NOT a SHE-only excess from
+    #   arXiv:2611.36702, which reports a 1.4451x spread in peak luminosity across 7 mass models)
+    # A_she = 1.0  => 2x heating excess (posed PC-005338 / 2304.01850)
+    # A_she = 2.2  => 3.196x Z>=104 boost within HFB at 1 d (2304.02125: 0.00163 / 0.00051 Msun)
+    # A_she = 8.8  => 9.804x combined HFB-vs-FRDM stress test (NOT SHE-only:
+    #   3.196x from Z>=104 * 3.067x HFB-vs-FRDM already present below Z=104)
     sweep = []
-    for label, A_val in [("Ross26_plus35pct", 0.35), ("PC5338_2x", 1.0), ("Holmbeck23_3p2x_HFB_1d", 2.2), ("Holmbeck23_8p8x_HFB_vs_FRDM", 8.8)]:
+    for label, A_val in [
+        ("Illustrative_plus35pct_sub2x", 0.35),
+        ("PC5338_2x", 1.0),
+        ("Holmbeck23_3p2x_HFB_Zge104_only", 2.2),
+        ("Combined_9p8x_HFB_vs_FRDM_stress_test_not_SHE_only", 8.8),
+    ]:
         p_t = dict(base_2comp, A_she=A_val)
         p_eq = dict(base_2comp_eq, A_she=A_val)
         f_pol = fisher_analysis(p_t, keys_D, t_early_full, 0.10, "grizJHK", priors=priors_D, she_mode=she_mode)

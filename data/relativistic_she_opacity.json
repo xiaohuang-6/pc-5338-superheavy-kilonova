@@ -200,7 +200,7 @@
         "scenario": "HFB31_GRMHD_ensemble_2611"
       }
     ],
-    "physical_conclusion": "Even at X_SHE = 0.030 (optimistic single trajectory), changing kappa_SHE across the full 0.5-30 cm^2/g bracket moves linear-mixed kappa_eff only from 9.72 to 10.60 cm^2/g (+9.1%) in a lanthanide/actinide-saturated baseline (kappa_base = 10 cm^2/g), because the lanthanides (X=0.10) and actinides (X=0.18) dominate opacity. HOWEVER, if 3d-to-6d replacement happens by redistributing mass OUT of lanthanides/actinides (as in 2304.02125 Fig. 4 renormalization!), the 3d proxy artificially lowers kappa_eff far more than relativistic 6d/7p Rf-Mt ions warrant."
+    "physical_conclusion": "Even at X_SHE = 0.030 (optimistic single trajectory), changing kappa_SHE across the full 0.5-30 cm^2/g bracket moves linear-mixed kappa_eff only from 9.72 to 10.60 cm^2/g (+9.1%) in a lanthanide/actinide-saturated baseline (kappa_base = 10 cm^2/g), because the lanthanides (X=0.10) and actinides (X=0.18) dominate opacity. HOWEVER, if mass is redistributed OUT of lanthanides/actinides into a low-opacity proxy (as in 2304.02125 Fig. 4 renormalization with kappa_proxy = 0.5 cm^2/g), that proxy lowers kappa_eff strongly; confirming whether the specific 3d elements (Z=21-28) underestimate Z>=104 opacity requires a direct Z=21-28 level/opacity comparison not performed here."
   },
   "schema": "pc-5338-relativistic-she-opacity/1",
   "she_vs_5d_lowest_odd_states": [

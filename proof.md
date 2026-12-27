@@ -18,13 +18,15 @@ In realistic multi-component kilonovae with *unconstrained* ejecta mass, velocit
   - Equatorial $80^\circ$, full nuisance, `0.05 mag` (`D3`): **only $2.218\sigma$** ($\mathrm{SNR}_{\mathrm{marg}} = 1.834$, $\mathrm{VIF} = 436.4$, $\ln B_{10} = +0.470$, $3\sigma$ Fisher threshold $A_{\mathrm{SHE}} = 1.636$).
 - **Original v1 lognormal pulse** (peaking at $t_{\mathrm{SHE}} = 0.35\,\mathrm{d}$, total-heating ratio `1.014, 1.278, 2.000, 2.283, 1.665` at `0.1, 0.2, 0.35, 0.6, 1.0 d` — *not* a flat $2\times$ plateau): yields slightly higher but still sub-$3\sigma$ values under consistent priors and free $(\dot{q}_0, \delta)$ (`D1`: $0.666\sigma$, $\ln B_{10} = -0.591$; `D3`: **$2.734\sigma$**, $\mathrm{SNR}_{\mathrm{marg}} = 2.263$, $\ln B_{10} = +1.536$, $3\sigma$ threshold $A_{\mathrm{SHE}} = 1.326$).
 
-Separability at $\ge 3\sigma$ re-emerges **only** for:
-1. **Stronger-than-$2\times$ heating ratios on equatorial ($80^\circ$) lanthanide-curtained sightlines with early ($t_0 = 0.1\,\mathrm{d}$) high-precision (`0.05 mag`) photometry** — e.g., single-trajectory HFB $Z=\text{all}/Z<104$ `3.2x` ($A_{\mathrm{SHE}} = 2.2$): sustained-box $4.552\sigma$ ($\ln B_{10} = +8.549$; lognormal $5.287\sigma$, $\ln B_{10} = +12.026$), whereas at `0.10 mag` it remains marginal ($2.721\sigma$ sustained, $3.023\sigma$ lognormal); or extreme HFB/FRDM `9.8x` ($A_{\mathrm{SHE}} = 8.8$): polar $4.917\sigma$ (sustained) / $5.370\sigma$ (lognormal), equatorial `0.10 mag` $6.485\sigma$ / $8.799\sigma$, equatorial `0.05 mag` $11.239\sigma$ / $15.990\sigma$ — **provided** relativistic $Z \ge 104$ opacities and shock cooling do not cancel the bump; or
+Separability at $\ge 3\sigma$ for a **$Z \ge 104$-only** heating boost re-emerges **only** for:
+1. **Stronger-than-$2\times$ $Z \ge 104$ heating on equatorial ($80^\circ$) lanthanide-curtained sightlines with early ($t_0 = 0.1\,\mathrm{d}$) high-precision (`0.05 mag`) photometry** — e.g., the single-trajectory `2304.02125` HFB $Z=\text{all}/Z<104$ boost of `3.20x` ($A_{\mathrm{SHE}} = 2.20$, `0.00163 / 0.00051 M_sun`): equatorial `0.05 mag` gives $4.552\sigma$ ($\ln B_{10} = +8.549$ sustained; $5.287\sigma$, $+12.026$ lognormal), whereas equatorial `0.10 mag` is marginal ($2.721\sigma$ sustained, $3.023\sigma$ lognormal) and **polar $30^\circ$ (`0.10 mag`) is only $1.161\sigma$ (`+0.138`) / $1.376\sigma$ (`+0.273`) — a non-detection** — **provided** relativistic $Z \ge 104$ opacities and shock cooling do not cancel the bump; or
 2. **Non-photometric / external-prior channels** (prompt MeV fission $\gamma$-rays, cf. `2304.01850`, or tighter independent constraints on ejecta mass $M_{\mathrm{ej}}$ and the r-process background-heating normalization/slope $(\dot{q}_0, \delta)$).
+
+*(Revision-2 note on `9.8x` and `+35%`: From the `2304.02125` 1-day equal-heating masses `0.00051`, `0.00163`, and `0.005 M_sun`, the `9.804x` HFB-vs-FRDM ratio factorizes as `3.196x` ($Z \ge 104$: `0.00163/0.00051`) $\times$ `3.067x` (HFB vs FRDM already present *below* $Z = 104$: `0.005/0.00163`). Accordingly, we **withdraw** `9.8x` as evidence for polar-view detection of a $Z \ge 104$ excess and retain it in Section 4.2 strictly as a **combined nuclear-model + SHE stress test**. Likewise, the `A_SHE = 0.35` row is strictly an illustrative `+35%` sub-$2\times$ sensitivity point, not a superheavy-element excess from `2611.36702`, which reports a `1.4451x` spread in peak bolometric luminosity across 7 nuclear mass models.)*
 
 *(Revision-1 note: The earlier submission reported `D3 = 4.575σ` because its profile likelihood omitted the Gaussian priors applied in the Fisher matrix, held $(\dot{q}_0, \delta)$ fixed, used a single optimizer start, and modeled a lognormal pulse rather than a sustained `2x` `0.1–1 d` excess. Correcting all four withdraws the `4.58σ` equatorial-recovery claim for $A_{\mathrm{SHE}} = 1.0$; full ablation is in Table 4.1c.)*
 
-**Honest scope:** This submission is strictly a **partial result**. It does *not* provide converged ab initio Dirac–Fock/CI+MBPT line-by-line opacity tables for all $Z = 104\text{--}112$ ions, does *not* perform 3D GR$\nu$RMHD non-LTE Monte Carlo radiative transfer, and does *not* experimentally resolve the unmeasured nuclear masses, $\beta$-decay rates, or fission barriers of neutron-rich $A = 267\text{--}283$ nuclei. Instead, it certifies (i) exact symbolic and 80-dps Arb degeneracy/identifiability theorems, (ii) a relativistic atomic-structure and illustrative 5-bin Saha-ionization audit disproving the $3d$ proxy in `2304.02125`, (iii) a quantitative multi-component Fisher/profile-likelihood/Bayes-factor phase diagram comparing both heating-excess shapes with consistent priors and free background heating, (iv) a line-by-line Bateman and nuclear-table audit of `2304.02125` and `2611.36702`, and (v) verified primary-source errata across 2018–2026 arXiv literature.
+**Honest scope:** This submission is strictly a **partial result**. It does *not* provide converged ab initio Dirac–Fock/CI+MBPT line-by-line opacity tables for all $Z = 104\text{--}112$ ions, does *not* directly tabulate or compare against $3d$-block ($Z = 21\text{--}28$) atomic levels or opacities, does *not* perform 3D GR$\nu$RMHD non-LTE Monte Carlo radiative transfer, and does *not* experimentally resolve the unmeasured nuclear masses, $\beta$-decay rates, or fission barriers of neutron-rich $A = 267\text{--}283$ nuclei. Instead, it certifies (i) exact symbolic and 80-dps Arb degeneracy/identifiability theorems, (ii) a relativistic $Z = 104\text{--}109$ vs $5d$-homologue atomic-structure and illustrative 5-bin Saha-ionization audit, (iii) a quantitative multi-component Fisher/profile-likelihood/Bayes-factor phase diagram comparing both heating-excess shapes with consistent priors and free background heating, (iv) a line-by-line Bateman and nuclear-table audit of `2304.02125` and `2611.36702`, and (v) verified primary-source errata across 2018–2026 arXiv literature.
 
 ---
 
@@ -60,8 +62,8 @@ Certified 80-dps Arb enclosures (with $\delta = 13/10$, arb radius $\le 9\times 
 |---|---:|---:|---:|---:|---:|---:|
 | Posed PC-005338 (`2304.01850`) | `2.00000` | `-0.75257` | `2.90485` | `1.70436` | `0.76598` | `0.70711` |
 | `2304.02125` 1 d $Z \ge 104$ within HFB | `3.19608` | `-1.26154` | `5.97495` | `2.44437` | `0.63961` | `0.55936` |
-| `2304.02125` 1 d HFB vs FRDM (`Z=all`) | `9.80392` | `-2.47850` | `33.5143` | `5.78916` | `0.41562` | `0.31937` |
-| `2611.36702` peak HFB27 vs HFB31 | `1.44507` | `-0.39972` | `1.76190` | `1.32736` | `0.86797` | `0.83187` |
+| `2304.02125` 1 d HFB $Z=\text{all}$ / FRDM $Z=\text{all}$ (combined: `3.196x` $Z \ge 104$ $\times$ `3.067x` HFB/FRDM $Z<104$) | `9.80392` | `-2.47850` | `33.5143` | `5.78916` | `0.41562` | `0.31937` |
+| `2611.36702` peak-luminosity spread (HFB27 vs HFB31 across 7 mass models; not SHE-only) | `1.44507` | `-0.39972` | `1.76190` | `1.32736` | `0.86797` | `0.83187` |
 
 *(Revision-1 fix: corrected `2611.36702` row from stale rounded `1.76340 / 1.32793 / 0.86778` to exact 80-dps Arb values `1.76190 / 1.32736 / 0.86797` matching `data/analytic_identifiability.json`.)*
 
@@ -85,20 +87,22 @@ In the forward 1-component ODE at fixed $M = 0.005\,M_\odot$, $A_{\mathrm{SHE}} 
 
 Computed in [`submission/relativistic_she_opacity_analysis.py`](submission/relativistic_she_opacity_analysis.py) ([`data/relativistic_she_opacity.json`](data/relativistic_she_opacity.json)) from verbatim CI+SD (`2109.13716`) and CIPT (`1804.08244`, `1902.06819`) tables.
 
-### 3.1 Breakdown of the $3d$ Proxy Assumption in `2304.02125`
+### 3.1 Relativistic Shifts vs $5d$ Homologues (Scope of Comparison vs the `2304.02125` $3d$ Proxy)
 
-In `2304.02125` (line 239), elements $104 \le Z \le 112$ are evenly substituted by $3d$-block elements $21 \le Z \le 28$. Relativistic $7s_{1/2}$ contraction/stabilization and $6d$ destabilization invert level orderings and shift electric-dipole ($6d \to 7p$) excitations **deep into the optical and near-IR** relative to their $5d$ (and hence $3d$) homologues:
+In `2304.02125` (line 239), elements $104 \le Z \le 112$ are substituted by $3d$-block elements $21 \le Z \le 28$. **Scope correction (revision 2):** Our atomic audit compares $Z = 104\text{--}109$ verbatim energy levels **only against their $5d$ periodic-group homologues** (Hf–Os), *not* directly against $3d$-element ($Z = 21\text{--}28$) level or opacity data. Accordingly, we **withdraw** our earlier statement that these data disprove the $3d$-block proxy; doing so would require a direct $Z = 21\text{--}28$ level/opacity comparison not performed here.
 
-| SHE Ion | $E_{\mathrm{odd,1}}^{\mathrm{SHE}}$ ($\mathrm{cm}^{-1}$) | $\lambda_{\mathrm{odd,1}}^{\mathrm{SHE}}$ (nm) | $5d$ Homologue | $E_{\mathrm{odd,1}}^{5d}$ ($\mathrm{cm}^{-1}$) | Redshift $E_{5d}/E_{\mathrm{SHE}}$ | Source |
+What the verbatim CI+SD/CIPT tables *do* establish is a large relativistic departure from the $5d$ homologues driven by $7s_{1/2}$ contraction/stabilization and $6d$ destabilization, shifting the lowest odd-parity ($6d \to 7p$) level downward by `1.32x–3.84x` into **wavelength bands that depend on the ion stage** — **mid-IR** for `Rf I` (`3,653.6 nm`), **near-IR** for neutral `Db I`, `Bh I`, and `Hs I` (`763.8–1,517.2 nm`), **optical** for `Rf II`, `Sg I`, and `Mt I` (`457.1–679.5 nm`), and **ultraviolet** for `Rf IV` (`197.0 nm`, which dominates at `0.1–0.2 d` in Table 3.2):
+
+| SHE Ion | $E_{\mathrm{odd,1}}^{\mathrm{SHE}}$ ($\mathrm{cm}^{-1}$) | $\lambda_{\mathrm{odd,1}}^{\mathrm{SHE}}$ (nm, band) | $5d$ Homologue | $E_{\mathrm{odd,1}}^{5d}$ ($\mathrm{cm}^{-1}$) | Redshift $E_{5d}/E_{\mathrm{SHE}}$ | Source |
 |---|---:|---:|---|---:|---:|---|
-| Rf I | `2,737` | `3,653.6` | Hf I | `10,508.88` | **`3.840x`** | `2109.13716` Tables I–II |
-| Rf II | `19,050` | `524.9` | Hf II | `28,068.79` | **`1.473x`** | `2109.13716` Tables I–II |
-| Rf IV | `50,770` | `197.0` | Hf IV | `67,039` | **`1.320x`** | `2109.13716` Tables I–II |
-| Db I | `6,591` | `1,517.2` | Ta I | `17,385` | **`2.638x`** | `1804.08244` Tables I–II |
-| Sg I | `14,717` | `679.5` | W I | (6s$\to$6p) | — | `1902.06819` Table I |
-| Bh I | `12,792` | `781.7` | Re I | `18,950` | **`1.481x`** | `1902.06819` Table I & line 344 |
-| Hs I | `13,093` | `763.8` | Os I | `22,615.69` | **`1.727x`** | `1902.06819` Table II & line 352 |
-| Mt I | `21,879` | `457.1` | Ir I | — | — | `1902.06819` Table II |
+| Rf I | `2,737` | `3,653.6` (mid-IR) | Hf I | `10,508.88` | **`3.840x`** | `2109.13716` Tables I–II |
+| Rf II | `19,050` | `524.9` (optical) | Hf II | `28,068.79` | **`1.473x`** | `2109.13716` Tables I–II |
+| Rf IV | `50,770` | `197.0` (UV) | Hf IV | `67,039` | **`1.320x`** | `2109.13716` Tables I–II |
+| Db I | `6,591` | `1,517.2` (near-IR) | Ta I | `17,385` | **`2.638x`** | `1804.08244` Tables I–II |
+| Sg I | `14,717` | `679.5` (optical) | W I | (6s$\to$6p) | — | `1902.06819` Table I |
+| Bh I | `12,792` | `781.7` (near-IR) | Re I | `18,950` | **`1.481x`** | `1902.06819` Table I & line 344 |
+| Hs I | `13,093` | `763.8` (near-IR) | Os I | `22,615.69` | **`1.727x`** | `1902.06819` Table II & line 352 |
+| Mt I | `21,879` | `457.1` (optical) | Ir I | — | — | `1902.06819` Table II |
 
 Fine-structure spin–orbit and ground-state inversion ratios (`2109.13716`):
 - **Rf II / Hf II** $d$-shell SO splitting: `7,026 / 3,050.88 = 2.303x`.
@@ -206,27 +210,28 @@ All entries below use deterministic 7-start optimization (`ablation_priors_q0_de
 
 *(Comparison with single-start reviewer rerun: single-start from `p0_base` reproduces `D1 = 1.039σ`, `D3 = 5.402σ` [`lognormal`, with priors] and `D3 = 4.651σ` [`sustained_box`, with priors, `eps = 0.08`]; deterministic 7-start optimization finds slightly deeper `E_shock > 0` minima at `D1 = 0.903σ`, `D3 = 4.720σ` [`lognormal`] and `D3 = 3.615σ` [`sustained_box`].)*
 
-### 4.2 Heating-Ratio Sweep Across Literature Models (Full Nuisance + Free $\dot{q}_0, \delta$, $0.1\text{--}45\,\mathrm{d}$)
+### 4.2 Heating-Ratio Sweep and Combined Nuclear-Model Stress Test (Full Nuisance + Free $\dot{q}_0, \delta$, $0.1\text{--}45\,\mathrm{d}$)
 
 **Primary: `sustained_box` (`0.1–1.0 d` smoothed plateau)**
 
-| Literature Benchmark | $A_{\mathrm{SHE}}$ | Polar $30^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.05 mag` ($\sigma$ / $\ln B_{10}$) |
+| Heating Benchmark | $A_{\mathrm{SHE}}$ | Polar $30^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.05 mag` ($\sigma$ / $\ln B_{10}$) |
 |---|---:|---:|---:|---:|
-| `2611.36702` ensemble (`+35%`) | `0.35` | `0.204` / `-0.760` | `0.470` / `-1.504` | `0.862` / `-1.833` |
+| Illustrative `+35%` sub-$2\times$ sensitivity\* | `0.35` | `0.204` / `-0.760` | `0.470` / `-1.504` | `0.862` / `-1.833` |
 | Posed PC-005338 (`2x`) | `1.00` | `0.542` / `-0.472` | `1.255` / `-0.694` | `2.218` / `+0.470` |
-| `2304.02125` HFB `Z=all/Z<104` (`3.2x`) | `2.20` | `1.161` / `+0.138` | `2.721` / `+2.331` | **`4.552` / `+8.549`** |
-| `2304.02125` HFB/FRDM (`9.8x`) | `8.80` | **`4.917` / `+12.089`** | **`6.485` / `+20.997`** | **`11.239` / `+62.713`** |
+| `2304.02125` HFB `Z=all/Z<104` (`3.20x`, $Z \ge 104$ only) | `2.20` | `1.161` / `+0.138` | `2.721` / `+2.331` | **`4.552` / `+8.549`** |
+| Combined HFB/FRDM stress test (`9.80x`, **not** SHE-only†) | `8.80` | `4.917` / `+12.089` | `6.485` / `+20.997` | `11.239` / `+62.713` |
 
 **Parallel: original `lognormal` pulse ($t_{\mathrm{SHE}} = 0.35\,\mathrm{d}$)**
 
-| Literature Benchmark | $A_{\mathrm{SHE}}$ | Polar $30^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.05 mag` ($\sigma$ / $\ln B_{10}$) |
+| Heating Benchmark | $A_{\mathrm{SHE}}$ | Polar $30^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.05 mag` ($\sigma$ / $\ln B_{10}$) |
 |---|---:|---:|---:|---:|
-| `2611.36702` ensemble (`+35%`) | `0.35` | `0.253` / `-0.962` | `0.580` / `-1.659` | `1.074` / `-1.856` |
+| Illustrative `+35%` sub-$2\times$ sensitivity\* | `0.35` | `0.253` / `-0.962` | `0.580` / `-1.659` | `1.074` / `-1.856` |
 | Posed PC-005338 (`2x`) | `1.00` | `0.666` / `-0.591` | `1.508` / `-0.515` | `2.734` / `+1.536` |
-| `2304.02125` HFB `Z=all/Z<104` (`3.2x`) | `2.20` | `1.376` / `+0.273` | **`3.023` / `+3.086`** | **`5.287` / `+12.026`** |
-| `2304.02125` HFB/FRDM (`9.8x`) | `8.80` | **`5.370` / `+14.417`** | **`8.799` / `+38.543`** | **`15.990` / `+127.235`** |
+| `2304.02125` HFB `Z=all/Z<104` (`3.20x`, $Z \ge 104$ only) | `2.20` | `1.376` / `+0.273` | **`3.023` / `+3.086`** | **`5.287` / `+12.026`** |
+| Combined HFB/FRDM stress test (`9.80x`, **not** SHE-only†) | `8.80` | `5.370` / `+14.417` | `8.799` / `+38.543` | `15.990` / `+127.235` |
 
-Note that `2611.36702` (30-tracer GR$\nu$RMHD disk ensemble, $\langle Y_e \rangle = 0.247$) reports only a `1.4451x` max-to-min peak bolometric spread across 7 mass models (`HFB27 = 1.552e40`, `HFB31 = 1.074e40 erg s^-1`), sharply below single-trajectory extremes (`2304.02125`).
+\*Generic sub-$2\times$ early-heating sensitivity point — **not** presented as a superheavy-element excess from `2611.36702`. That paper (30-tracer GR$\nu$RMHD disk ensemble, $\langle Y_e \rangle = 0.247$) reports a `1.4451x` (`~1.45x`) max-to-min spread in *peak bolometric luminosity* across 7 nuclear mass models (`HFB27 = 1.552e40`, `HFB31 = 1.074e40 erg s^-1`; `HFB27` vs `FRDM2012 = 1.210e40` is `+28.26%` own-peak / `+31.64%` in `tab:lcstats`), not an isolated $Z \ge 104$ heating excess.  
+†From the `2304.02125` 1-day equal-heating masses (`0.00051`, `0.00163`, and `0.005 M_sun`), `0.005 / 0.00051 = 9.804x` factorizes into **`3.196x`** from $Z \ge 104$ nuclei (`0.00163 / 0.00051`) $\times$ **`3.067x`** from an HFB-vs-FRDM difference **already present below $Z = 104$** (`0.005 / 0.00163`). Thus the `9.80x` row **cannot** support polar-view detection of a pure $Z \ge 104$ excess; the $Z \ge 104$-only `3.20x` row yields only **`1.161σ` (sustained) / `1.376σ` (lognormal)** in polar view (`0.10 mag`).
 
 ---
 
@@ -236,7 +241,7 @@ Computed in [`submission/audit_she_nuclear_tables.py`](submission/audit_she_nucl
 
 1. **E1 (`2304.02125` Table sums & `line 148` verified, `Z >= 107` negligible):** At 7.5 h, $\sum X^{\mathrm{HFB}} = 0.02947$ (matches `3.0e-2`), $\sum X^{\mathrm{FRDM}} = 1.589\times 10^{-5}$ (matches `1.6e-5`), with `>99.9999%` of HFB $Z \ge 104$ mass concentrated in $Z = 104\text{--}106$ (`X_{Z>=107} = 6.69e-10`). Total SHE heating is `7.845e42 erg s^-1` (HFB, `99.992%` fission) vs `3.681e39 erg s^-1` (FRDM) — a **`2,131x`** ratio at 7.5 h (`396.3x` at 1 d, `586.5x` at 1 w, `22,646x` at 1 mo).
 2. **E2 (`2304.02125` line 200 vs Tables 1–2, $^{275}\mathrm{Rf}\to{}^{275}\mathrm{Db}$ secular equilibrium):** Text quotes $t_{1/2}(^{275}\mathrm{Rf}) = 7.1\,\mathrm{h}$, while $X(^{275}\mathrm{Rf})$, $X(^{275}\mathrm{Db})$, and $X(^{275}\mathrm{Sg})$ *all* decay between 7.5 h and 1 d with $t_{1/2,\mathrm{eff}} = 3.331, 3.329, 3.356\,\mathrm{h}$, keeping $X(^{275}\mathrm{Db})/X(^{275}\mathrm{Rf}) = 0.01847$ (7.5 h) and $0.01844$ (1 d) and $\dot{Q}(^{275}\mathrm{Db})/\dot{Q}(^{275}\mathrm{Rf}) = 1.660\text{--}1.663$. If $7.1\,\mathrm{h}$ is the partial SF half-life, competing $\beta$-decay at $1.66\times$ gives $t_{1/2,\mathrm{tot}} \approx 2.67\,\mathrm{h}$ (consistent with the $3.33\,\mathrm{h}$ decay and $Q_{\mathrm{sf}} \approx 260\text{--}278\,\mathrm{MeV}$). Also $^{269}\mathrm{Rf}$ decays with $t_{1/2,\mathrm{eff}} = 74.5\text{--}75.0\,\mathrm{d}$ (`15x` shorter than `KZ` `3.07 yr` in `2611.36702`), and $^{268}\mathrm{Rf}(\alpha)$ / $^{278}\mathrm{Db}(\mathrm{f})$ show `16.9x` / `7.47x` specific-$\dot{q}$ discrepancies between HFB and FRDM.
-3. **E3 (`2304.02125` line 275 mass renormalization):** Equalizing 1-day heating to FRDM `0.005 M_sun` yields `0.00051` (HFB `Z=all`), `0.00163` (HFB `Z<104`), `0.00541 M_sun` (HFB `Z<90`) — i.e., `Z >= 104` supplies `68.71%` of HFB 1-day heating (`3.196x` over `Z < 104`), and HFB `Z=all` is `9.804x` FRDM `Z=all` (vs the `~2x` figure in `2304.01850`).
+3. **E3 (`2304.02125` line 275 mass renormalization):** Equalizing 1-day heating to FRDM `0.005 M_sun` yields `0.00051` (HFB `Z=all`), `0.00163` (HFB `Z<104`), `0.00541 M_sun` (HFB `Z<90`) — i.e., `Z >= 104` supplies `68.71%` of HFB 1-day heating (`3.196x` over `Z < 104`: `0.00163/0.00051`), while the remaining `3.067x` (`0.005/0.00163`) of the combined `9.804x` HFB-vs-FRDM ratio (`0.005/0.00051 = 3.196 × 3.067`) is already present below $Z = 104$ (vs the `~2x` figure in `2304.01850`).
 4. **E4 (`2304.02125` typos):** Caption line 175 writes $10^{-1.3}$ instead of $t^{-1.3}$; line 221 writes `alpha-day`; line 291 writes `ejecta es`; line 319 writes `meterorites`; `data_1month.tex` line 2 specifies `{c c r c c r c}` (7 columns for a 5-column table).
 5. **E5 (`2304.01850` line 991):** Writes `neuron-rich` for `neutron-rich` and cites `Arnould2006` (BRUSLIB) for HFB-14 barriers (primary barrier paper is Goriely, Samyn & Pearson 2007, `Goriely2007`).
 6. **E6 (`2503.15084` taxonomy & epoch mismatch):** Calls $^{222}\mathrm{Rn}$ ($Z=86$), $^{223,224}\mathrm{Ra}$ ($Z=88$), and $^{225}\mathrm{Ac}$ ($Z=89$) "superheavy elements," and its earliest AT 2023vfi data point is `1.2 d` — placing **no** constraint on $Z \ge 104$ early-time ($0.1\text{--}1\,\mathrm{d}$) heating.

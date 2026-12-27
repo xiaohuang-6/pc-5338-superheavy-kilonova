@@ -229,7 +229,7 @@
   "heating_ratio_sweep": [
     {
       "A_she_excess": 0.35,
-      "case": "Ross26_plus35pct",
+      "case": "Illustrative_plus35pct_sub2x",
       "equatorial_80deg_0p05mag_fisher_snr_marg": 0.795,
       "equatorial_80deg_0p05mag_ln_B10": -1.833,
       "equatorial_80deg_0p05mag_profile_sigma": 0.862,
@@ -255,7 +255,7 @@
     },
     {
       "A_she_excess": 2.2,
-      "case": "Holmbeck23_3p2x_HFB_1d",
+      "case": "Holmbeck23_3p2x_HFB_Zge104_only",
       "equatorial_80deg_0p05mag_fisher_snr_marg": 3.37,
       "equatorial_80deg_0p05mag_ln_B10": 8.549,
       "equatorial_80deg_0p05mag_profile_sigma": 4.552,
@@ -268,7 +268,7 @@
     },
     {
       "A_she_excess": 8.8,
-      "case": "Holmbeck23_8p8x_HFB_vs_FRDM",
+      "case": "Combined_9p8x_HFB_vs_FRDM_stress_test_not_SHE_only",
       "equatorial_80deg_0p05mag_fisher_snr_marg": 3.452,
       "equatorial_80deg_0p05mag_ln_B10": 62.713,
       "equatorial_80deg_0p05mag_profile_sigma": 11.239,
@@ -283,7 +283,7 @@
   "heating_ratio_sweep_lognormal": [
     {
       "A_she_excess": 0.35,
-      "case": "Ross26_plus35pct",
+      "case": "Illustrative_plus35pct_sub2x",
       "equatorial_80deg_0p05mag_fisher_snr_marg": 0.999,
       "equatorial_80deg_0p05mag_ln_B10": -1.856,
       "equatorial_80deg_0p05mag_profile_sigma": 1.074,
@@ -309,7 +309,7 @@
     },
     {
       "A_she_excess": 2.2,
-      "case": "Holmbeck23_3p2x_HFB_1d",
+      "case": "Holmbeck23_3p2x_HFB_Zge104_only",
       "equatorial_80deg_0p05mag_fisher_snr_marg": 3.869,
       "equatorial_80deg_0p05mag_ln_B10": 12.026,
       "equatorial_80deg_0p05mag_profile_sigma": 5.287,
@@ -322,7 +322,7 @@
     },
     {
       "A_she_excess": 8.8,
-      "case": "Holmbeck23_8p8x_HFB_vs_FRDM",
+      "case": "Combined_9p8x_HFB_vs_FRDM_stress_test_not_SHE_only",
       "equatorial_80deg_0p05mag_fisher_snr_marg": 4.017,
       "equatorial_80deg_0p05mag_ln_B10": 127.235,
       "equatorial_80deg_0p05mag_profile_sigma": 15.99,

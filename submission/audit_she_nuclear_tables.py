@@ -510,7 +510,11 @@ def audit_mass_renorm_and_lit_errors() -> dict:
             "qdot_1d_HFB_all_over_lt104_SHE_boost": float(arb_str(q_ratio_she_within_hfb, 6)),
             "qdot_1d_HFB_lt104_over_lt90_ACT_boost": float(arb_str(q_ratio_act_within_hfb, 6)),
             "SHE_fraction_of_HFB_1d_heating": float(arb_str(frac_she_hfb_1d, 6)),
-            "note": "In 2304.02125 at 1 day, Z>=104 supplies 68.7% of total HFB heating (3.20x boost over Z<104), and HFB Z=all is 9.80x FRDM Z=all (vs the ~2x typical 0.1-1 d excess quoted in 2304.01850).",
+            "note": (
+                "In 2304.02125 at 1 day, HFB Z=all / FRDM Z=all = 0.005/0.00051 = 9.804x factorizes into "
+                "3.196x from Z>=104 nuclei (0.00163/0.00051; 68.7% of HFB 1-day heating) times "
+                "3.067x from HFB-vs-FRDM differences already present below Z=104 (0.005/0.00163)."
+            ),
         },
         "ross_2611_36702_lcstats_audit": {
             "L_peak_max_over_min": round(l_hfb27 / l_hfb31, 4),

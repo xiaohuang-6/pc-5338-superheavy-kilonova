@@ -202,8 +202,8 @@ def arb_certifications() -> dict:
     delta = arb("13") / arb("10")  # 1.3 exact
     # For A = 2 (the 2x heating excess at 0.1-1 d in PC-005338 / 2304.01850)
     # and A = 3.20 (the 2304.02125 1-day Z>=104 boost within HFB: 0.00163/0.00051)
-    # and A = 9.80 (the 2304.02125 1-day HFB Z=all / FRDM Z=all ratio: 0.005/0.00051)
-    # and A = 1.445 (the 2611.36702 30-tracer ensemble peak spread HFB27/HFB31)
+    # and A = 9.80 (combined 2304.02125 HFB Z=all / FRDM Z=all ratio = 3.20 Z>=104 * 3.07 HFB/FRDM Z<104; not SHE-only)
+    # and A = 1.445 (the 2611.36702 30-tracer ensemble peak-luminosity spread HFB27/HFB31 across 7 mass models)
     boosts = {}
     for label, A_val in [
         ("PC5338_2x", arb(2)),
