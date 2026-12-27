@@ -6,14 +6,25 @@
 
 ## 1. Executive Answer and Honest Scope
 
-**Answer (conditional, model-bracketed):** Under a *known* ejecta mass, velocity, opacity, and 1D spherical geometry, a factor-of-two ($A_{\mathrm{SHE}} = 1.0$) early-time ($0.1\text{--}1\,\mathrm{d}$) transactinide ($Z \ge 104$) radioactive heating excess is strongly detectable ($\Delta m_{\mathrm{bol}} = -0.75257\,\mathrm{mag}$ at fixed $M,\kappa$; $\mathrm{SNR} = 10.16\sigma$, $\ln B_{10} = +47.92$ at $\sigma_m = 0.10\,\mathrm{mag}$). In realistic multi-component kilonovae with *unconstrained* ejecta mass, velocity, lanthanide-poor wind, 3D inclination/azimuth, shock-cooling emission, and nuclear-mass-model baseline uncertainty, **a generic $2\times$ excess at $0.1\text{--}1\,\mathrm{d}$ is *not* observationally separable in polar/typical viewing geometries or with $\ge 0.45\,\mathrm{d}$ start times** (polar $30^\circ$: profile detection $0.69\sigma$–$1.12\sigma$, $\ln B_{10} = -0.88$ to $-0.71$, variance inflation factor $\mathrm{VIF} = 265$–$409$; AT 2017gfo-like $t_0 = 0.45\,\mathrm{d}$: $0.72\sigma$, $\mathrm{VIF} = 583$; AT 2023vfi-like $t_0 = 1.2\,\mathrm{d}$: $0.29\sigma$, $\mathrm{VIF} = 2630$).
+**Answer (conditional, model-bracketed; revision 1):** Under a *known* ejecta mass, velocity, opacity, background heating $(\dot{q}_0, \delta)$, and 1D spherical geometry, a factor-of-two ($A_{\mathrm{SHE}} = 1.0$) early-time ($0.1\text{--}1\,\mathrm{d}$) transactinide ($Z \ge 104$) radioactive heating excess is strongly detectable: for the smoothed sustained $2\times$ plateau over $0.1\text{--}1.0\,\mathrm{d}$, $\mathrm{SNR} = 11.936\sigma$ ($\ln B_{10} = +67.371$ at $\sigma_m = 0.10\,\mathrm{mag}$); for the original v1 lognormal pulse peaking near $0.35\,\mathrm{d}$, $\mathrm{SNR} = 10.161\sigma$ ($\ln B_{10} = +47.921$).
 
-Separability re-emerges **only** in a narrow corner of observing/physical parameter space:
-1. **Equatorial (lanthanide-curtained) sightlines** ($\theta \approx 80^\circ$) where the polar blue wind is geometrically suppressed, **paired with early cadence ($t_0 \le 0.1\text{--}0.2\,\mathrm{d}$) and $\le 0.05\,\mathrm{mag}$ multi-band photometry** ($\mathrm{SNR}_{\mathrm{marg}} = 3.57\sigma$, profile $4.58\sigma$, $\ln B_{10} = +7.81$ at $A_{\mathrm{SHE}} = 1.0$, dropping the $3\sigma$ threshold to $A_{\mathrm{SHE}} = 0.84$); or
-2. **Extreme single-trajectory optimistic HFB27/HFB-14 heating** ($\ge 3.2\times$ within HFB, $A_{\mathrm{SHE}} \ge 2.2$: equatorial $4.68\sigma$, $\ln B_{10} = +9.20$; $9.8\times$ HFB vs FRDM, $A_{\mathrm{SHE}} = 8.8$: polar $4.16\sigma$, equatorial $9.37\sigma$), **provided** relativistic $Z \ge 104$ atomic opacities and shock-cooling emission do not cancel the bump; or
-3. **Non-photometric channels** (prompt MeV fission $\gamma$-rays, cf. `2304.01850`, or an independent dynamical/GW ejecta-mass prior breaking the exact scaling degeneracy).
+In realistic multi-component kilonovae with *unconstrained* ejecta mass, velocity, lanthanide-poor wind, 3D inclination/azimuth, shock-cooling emission, **consistent Gaussian priors in both Fisher and profile-likelihood/Bayes-factor analyses**, and **uncertain background heating ($\dot{q}_0$ prior $0.3$, $\delta$ prior $0.1$)**, **a generic factor-of-two ($A_{\mathrm{SHE}} = 1.0$) excess at $0.1\text{--}1\,\mathrm{d}$ is *not* separable at $\ge 3\sigma$ in *any* tested viewing geometry — including equatorial ($80^\circ$) sightlines with early ($t_0 = 0.1\,\mathrm{d}$), high-precision (`0.05 mag`) photometry**:
 
-**Honest scope:** This submission is strictly a **partial result**. It does *not* provide converged ab initio Dirac–Fock/CI+MBPT line-by-line opacity tables for all $Z = 104\text{--}112$ ions across ionization stages I–XI, does *not* perform 3D GR$\nu$RMHD non-LTE Monte Carlo radiative transfer, and does *not* experimentally resolve the unmeasured nuclear masses, $\beta$-decay rates, or fission barriers of neutron-rich $A = 267\text{--}283$ nuclei. Instead, it certifies (i) exact symbolic and 80-dps Arb degeneracy/identifiability theorems, (ii) a relativistic atomic-structure and Saha-ionization audit disproving the $3d$ proxy in `2304.02125`, (iii) a quantitative multi-component Fisher/profile-likelihood/Bayes-factor phase diagram, (iv) a line-by-line Bateman and nuclear-table audit of `2304.02125` and `2611.36702`, and (v) verified primary-source errata across 2018–2026 arXiv literature.
+- **Sustained smoothed $2\times$ excess over $0.1\text{--}1.0\,\mathrm{d}$ (matching the posed PC-005338 excess):**
+  - Polar $30^\circ$, 2-component (`C1`, `0.10 mag`): profile $0.642\sigma$, $\mathrm{SNR}_{\mathrm{marg}} = 0.546$, $\mathrm{VIF} = 726.5$, $\ln B_{10} = -0.572$.
+  - AT 2017gfo-like $t_0 = 0.45\,\mathrm{d}$ (`C2`): $0.439\sigma$, $\mathrm{VIF} = 1334.7$, $\ln B_{10} = -0.376$.
+  - AT 2023vfi-like $t_0 = 1.2\,\mathrm{d}$ (`C3`): $0.268\sigma$, $\mathrm{VIF} = 2895.7$, $\ln B_{10} = +0.036$.
+  - Polar $30^\circ$, full 3D + shock + opacity + background-heating nuisance (`D1`, `0.10 mag`): $0.542\sigma$, $\mathrm{SNR}_{\mathrm{marg}} = 0.465$, $\mathrm{VIF} = 998.8$, $\ln B_{10} = -0.472$ (`D2` with `0.20 mag` nuclear floor: $0.322\sigma$, $\ln B_{10} = -0.063$).
+  - Equatorial $80^\circ$, full nuisance, `0.05 mag` (`D3`): **only $2.218\sigma$** ($\mathrm{SNR}_{\mathrm{marg}} = 1.834$, $\mathrm{VIF} = 436.4$, $\ln B_{10} = +0.470$, $3\sigma$ Fisher threshold $A_{\mathrm{SHE}} = 1.636$).
+- **Original v1 lognormal pulse** (peaking at $t_{\mathrm{SHE}} = 0.35\,\mathrm{d}$, total-heating ratio `1.014, 1.278, 2.000, 2.283, 1.665` at `0.1, 0.2, 0.35, 0.6, 1.0 d` — *not* a flat $2\times$ plateau): yields slightly higher but still sub-$3\sigma$ values under consistent priors and free $(\dot{q}_0, \delta)$ (`D1`: $0.666\sigma$, $\ln B_{10} = -0.591$; `D3`: **$2.734\sigma$**, $\mathrm{SNR}_{\mathrm{marg}} = 2.263$, $\ln B_{10} = +1.536$, $3\sigma$ threshold $A_{\mathrm{SHE}} = 1.326$).
+
+Separability at $\ge 3\sigma$ re-emerges **only** for:
+1. **Stronger-than-$2\times$ heating ratios on equatorial ($80^\circ$) lanthanide-curtained sightlines with early ($t_0 = 0.1\,\mathrm{d}$) high-precision (`0.05 mag`) photometry** — e.g., single-trajectory HFB $Z=\text{all}/Z<104$ `3.2x` ($A_{\mathrm{SHE}} = 2.2$): sustained-box $4.552\sigma$ ($\ln B_{10} = +8.549$; lognormal $5.287\sigma$, $\ln B_{10} = +12.026$), whereas at `0.10 mag` it remains marginal ($2.721\sigma$ sustained, $3.023\sigma$ lognormal); or extreme HFB/FRDM `9.8x` ($A_{\mathrm{SHE}} = 8.8$): polar $4.917\sigma$ (sustained) / $5.370\sigma$ (lognormal), equatorial `0.10 mag` $6.485\sigma$ / $8.799\sigma$, equatorial `0.05 mag` $11.239\sigma$ / $15.990\sigma$ — **provided** relativistic $Z \ge 104$ opacities and shock cooling do not cancel the bump; or
+2. **Non-photometric / external-prior channels** (prompt MeV fission $\gamma$-rays, cf. `2304.01850`, or tighter independent constraints on ejecta mass $M_{\mathrm{ej}}$ and the r-process background-heating normalization/slope $(\dot{q}_0, \delta)$).
+
+*(Revision-1 note: The earlier submission reported `D3 = 4.575σ` because its profile likelihood omitted the Gaussian priors applied in the Fisher matrix, held $(\dot{q}_0, \delta)$ fixed, used a single optimizer start, and modeled a lognormal pulse rather than a sustained `2x` `0.1–1 d` excess. Correcting all four withdraws the `4.58σ` equatorial-recovery claim for $A_{\mathrm{SHE}} = 1.0$; full ablation is in Table 4.1c.)*
+
+**Honest scope:** This submission is strictly a **partial result**. It does *not* provide converged ab initio Dirac–Fock/CI+MBPT line-by-line opacity tables for all $Z = 104\text{--}112$ ions, does *not* perform 3D GR$\nu$RMHD non-LTE Monte Carlo radiative transfer, and does *not* experimentally resolve the unmeasured nuclear masses, $\beta$-decay rates, or fission barriers of neutron-rich $A = 267\text{--}283$ nuclei. Instead, it certifies (i) exact symbolic and 80-dps Arb degeneracy/identifiability theorems, (ii) a relativistic atomic-structure and illustrative 5-bin Saha-ionization audit disproving the $3d$ proxy in `2304.02125`, (iii) a quantitative multi-component Fisher/profile-likelihood/Bayes-factor phase diagram comparing both heating-excess shapes with consistent priors and free background heating, (iv) a line-by-line Bateman and nuclear-table audit of `2304.02125` and `2611.36702`, and (v) verified primary-source errata across 2018–2026 arXiv literature.
 
 ---
 
@@ -50,9 +61,13 @@ Certified 80-dps Arb enclosures (with $\delta = 13/10$, arb radius $\le 9\times 
 | Posed PC-005338 (`2304.01850`) | `2.00000` | `-0.75257` | `2.90485` | `1.70436` | `0.76598` | `0.70711` |
 | `2304.02125` 1 d $Z \ge 104$ within HFB | `3.19608` | `-1.26154` | `5.97495` | `2.44437` | `0.63961` | `0.55936` |
 | `2304.02125` 1 d HFB vs FRDM (`Z=all`) | `9.80392` | `-2.47850` | `33.5143` | `5.78916` | `0.41562` | `0.31937` |
-| `2611.36702` peak HFB27 vs HFB31 | `1.44507` | `-0.39972` | `1.76340` | `1.32793` | `0.86778` | `0.83187` |
+| `2611.36702` peak HFB27 vs HFB31 | `1.44507` | `-0.39972` | `1.76190` | `1.32736` | `0.86797` | `0.83187` |
 
-In the forward 1-component ODE at fixed $M = 0.005\,M_\odot$, $A_{\mathrm{SHE}} = 1.0$ ($2\times$ pulse at $t = 0.35\,\mathrm{d}$) brightens $L_{\mathrm{bol}}$ by `1.043x, 1.434x, 1.665x, 1.462x, 1.348x` at $t = 0.2, 0.5, 1, 3, 5\,\mathrm{d}$ when $\kappa = 10\,\mathrm{cm^2\,g^{-1}}$ is held fixed, but *reverses* to `0.360x, 0.495x, 0.579x, 0.549x, 0.585x` when $\kappa$ rises to $29\,\mathrm{cm^2\,g^{-1}}$.
+*(Revision-1 fix: corrected `2611.36702` row from stale rounded `1.76340 / 1.32793 / 0.86778` to exact 80-dps Arb values `1.76190 / 1.32736 / 0.86797` matching `data/analytic_identifiability.json`.)*
+
+In the forward 1-component ODE at fixed $M = 0.005\,M_\odot$, $A_{\mathrm{SHE}} = 1.0$ brightens $L_{\mathrm{bol}}$ at $t = 0.2, 0.5, 1, 3, 5\,\mathrm{d}$ when $\kappa = 10\,\mathrm{cm^2\,g^{-1}}$ is held fixed, and *reverses* below baseline when $\kappa$ rises to $29\,\mathrm{cm^2\,g^{-1}}$:
+- **Sustained smoothed $2\times$ (`0.1–1.0 d`):** `1.3752x, 1.6589x, 1.7467x, 1.4299x, 1.3234x` ($\kappa = 10$) vs `0.4744x, 0.5732x, 0.6076x, 0.5375x, 0.5745x` ($\kappa = 29$).
+- **Original lognormal pulse ($t_{\mathrm{SHE}} = 0.35\,\mathrm{d}$):** `1.0426x, 1.4339x, 1.6646x, 1.4617x, 1.3483x` ($\kappa = 10$) vs `0.3596x, 0.4954x, 0.5789x, 0.5490x, 0.5850x` ($\kappa = 29$).
 
 ### 2.3 Additional Certified Symbolic and Arb Results
 
@@ -94,7 +109,21 @@ Fine-structure spin–orbit and ground-state inversion ratios (`2109.13716`):
 
 ### 3.2 Early-Time ($0.1\text{--}1\,\mathrm{d}$) Ionization Stages and Opacity-Mixing Nonlinearity
 
-Using verbatim IPs for Rf III (`23.8505 eV`) and Rf IV (`31.9130 eV`, `2109.13716` line 510; Db I `7.034 eV`, `1804.08244` line 245) with illustrative Rf I/II estimates (`6.0, 14.4 eV`, flagged non-verbatim in JSON), LTE Saha balance along $M = 0.005\,M_\odot$, $v = 0.1c$ gives mean Rf charge **`3.058`** at $(0.1\,\mathrm{d}, 15{,}000\,\mathrm{K})$ and **`3.298`** at $(0.1\,\mathrm{d}, 20{,}000\,\mathrm{K})$, dropping to **`1.008`** at $(1.0\,\mathrm{d}, 5{,}000\,\mathrm{K})$. Thus $0.1\text{--}0.5\,\mathrm{d}$ transport requires **IV–XI** atomic data (analogous to `2304.05810`, which stops at Ra, $Z = 88$), whereas `2412.16688` stops at Lr ($Z = 103$, stages I–IV).
+Using verbatim IPs for Rf III (`23.8505 eV`) and Rf IV (`31.9130 eV`, `2109.13716` line 510; Db I `7.034 eV`, `1804.08244` line 245) with illustrative Rf I/II estimates (`6.0, 14.4 eV`, flagged non-verbatim in JSON), we compute an illustrative **5-bin LTE Saha balance** (explicit stages I–IV plus a single lumped `V+` bin with charge weight `4`) along $M = 0.005\,M_\odot$, $v = 0.1c$:
+
+| $t$ (d) | $T$ (K) | $\rho$ ($\mathrm{g\,cm^{-3}}$) | Rf I | Rf II | Rf III | Rf IV | Rf `V+` (lumped) | Mean charge |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `0.1` | `20,000` | `1.366e-10` | `0.0000` | `0.0000` | `0.0000` | `0.0199` | **`0.9801`** | **`>= 3.980`** (lower bound) |
+| `0.1` | `15,000` | `1.366e-10` | `0.0000` | `0.0000` | `0.0203` | **`0.9014`** | `0.0783` | `3.058` |
+| `0.2` | `12,000` | `1.707e-11` | `0.0000` | `0.0000` | `0.2616` | **`0.7375`** | `0.0009` | `2.739` |
+| `0.3` | `10,000` | `5.059e-12` | `0.0000` | `0.0002` | **`0.9137`** | `0.0862` | `0.0000` | `2.086` |
+| `0.5` | `7,500` | `1.093e-12` | `0.0000` | `0.0150` | **`0.9850`** | `0.0000` | `0.0000` | `1.985` |
+| `1.0` | `5,000` | `1.366e-13` | `0.0000` | **`0.9919`** | `0.0081` | `0.0000` | `0.0000` | `1.008` |
+
+*(Revision-1 correction: fixed stale `3.298` typo in v1 prose to `3.980` matching `data/relativistic_she_opacity.json`, and **withdrew** the earlier claim that `0.1–0.5 d` transport requires ion stages `IV–XI`.)* Specifically, in this illustrative trajectory:
+- At `0.3 d (10,000 K)` and `0.5 d (7,500 K)`, Rf is **predominantly in stage III** (`91.4%` and `98.5%`, respectively).
+- At `0.1 d (15,000 K)` and `0.2 d (12,000 K)`, Rf is **predominantly in stage IV** (`90.1%` and `73.8%`, respectively).
+- Only at the hottest early point `(0.1 d, 20,000 K)` does population spill into the lumped **`V+` bin (`98.0%`)**, making `mean_stage_charge = 3.98` a *lower bound*. Because this 5-bin Saha calculation truncates at `V+` (no Rf ionization potentials above Rf IV are included), it **cannot** determine how `V+` distributes among stage V and higher stages (and cannot show a need up to XI). It shows only that `2412.16688` (which stops at Lr, stages I–IV) lacks both $Z \ge 104$ elements and the $\ge \mathrm{V}$ ions populated at `(0.1 d, 20,000 K)`. For context, `2304.05810` computes higher stages (up to XI) only for $Z \le 88$ (stopping at Ra).
 
 Furthermore, in `2412.16688` (line 315), naive abundance-weighted averaging of single-element Planck mean expansion opacities gives `0.11 cm^2 g^-1` versus the true mixture HFR value `1.13 cm^2 g^-1` (**`10.27x` underestimate**) because of Sobolev saturation ($1 - e^{-\tau_l}$). In a lanthanide/actinide-saturated baseline ($\kappa_{\mathrm{base}} = 10\,\mathrm{cm^2\,g^{-1}}$) with $X_{Z\ge 104} = 0.030$, linear-mixing $\kappa_{\mathrm{SHE}} \in [0.5, 30]\,\mathrm{cm^2\,g^{-1}}$ shifts $\kappa_{\mathrm{eff}}$ only by `-2.85%` to `+6.00%` (`9.72` to `10.60 cm^2 g^-1`); the larger artificial blue shift in `2304.02125` Fig. 4 arises from *mass renormalization* that redistributes ejecta out of $f$-block elements into $3d$ proxies.
 
@@ -104,33 +133,98 @@ Additionally, `2605.26613` (lines 575–577) shows that the **work per ion pair*
 
 ## 4. Multi-Component Radiative-Diffusion, Fisher-Information, and Bayesian Identifiability Results
 
-Computed on a single-core CPU compute node in [`submission/kilonova_rt_fisher_bayesian.py`](submission/kilonova_rt_fisher_bayesian.py) ([`data/rt_fisher_bayesian.json`](data/rt_fisher_bayesian.json)). The forward model couples a 2-component (equatorial red + polar blue) Metzger/Arnett implicit backward-Euler diffusion ODE with Barnes (2016) channel-specific thermalization ($f_{\beta,e}, f_\alpha, f_{\mathrm{ff}}, f_\gamma$), opacity-dependent UV/optical line blanketing, Korobkin (2021) / Kawaguchi (2024) viewing-angle modulation ($\theta$, $\phi_{\mathrm{3D}}$), and Piro & Kollmeier (2018) shock cooling. All Fisher correlation matrices are strictly positive definite (`min_eig > 0`), centered finite-difference steps pass convergence verification (`fd_step_rel_diff <= 1.9e-8` in control), and all `least_squares` profile optimizers converge.
+Computed on a single-core CPU compute node in [`submission/kilonova_rt_fisher_bayesian.py`](submission/kilonova_rt_fisher_bayesian.py) ([`data/rt_fisher_bayesian.json`](data/rt_fisher_bayesian.json), schema `pc-5338-rt-fisher-bayesian/2`). The forward model couples a 2-component (equatorial red + polar blue) Metzger/Arnett implicit backward-Euler diffusion ODE with Barnes (2016) channel-specific thermalization ($f_{\beta,e}, f_\alpha, f_{\mathrm{ff}}, f_\gamma$), opacity-dependent UV/optical line blanketing, Korobkin (2021) / Kawaguchi (2024) viewing-angle modulation ($\theta$, $\phi_{\mathrm{3D}}$), and Piro & Kollmeier (2018) shock cooling.
 
-### 4.1 Separability Phase Diagram at $A_{\mathrm{SHE}} = 1.0$ ($2\times$ Heating at $0.1\text{--}1\,\mathrm{d}$)
+**Consistency upgrades in revision 1:**
+1. **Identical Gaussian priors in Fisher and profile likelihood:** Every prior used in `fisher_analysis` — $\sigma(\theta) = 15^\circ$, $\sigma(\phi_{\mathrm{3D}}) = 0.35$, $\sigma(\ln\kappa_{\mathrm{SHE}}) = 0.35$ (fixed to `0` under $H_0$ since $A_{\mathrm{SHE}}=0$, and collinear with $\ln\kappa_r$ in $H_1$ leaving $\sigma_{A,\mathrm{marg}}$ unchanged), $\sigma(E_{\mathrm{shock}}) = 3\times 10^{47}\,\mathrm{erg}$, $\sigma(\dot{q}_0) = 0.3$, $\sigma(\delta) = 0.1$ — is now included directly in the MAP profile-likelihood objective $\Delta\chi^2 = \chi^2_{\mathrm{data}} + \chi^2_{\mathrm{prior}}$ (prior means equal `true_params`, so $\chi^2_{H_1} = 0$ identically).
+2. **Free background heating $(\dot{q}_0, \delta)$:** Added across `B1`–`D3` and the full sweep (`q0` prior `0.3`, `delta` prior `0.1`; Control `A` intentionally fixes all parameters including `q0, delta`).
+3. **Deterministic 7-start optimization:** Eliminates false local-minimum inflation (e.g., at $A_{\mathrm{SHE}} = 8.8$ polar, single-start stalled at `12.535σ` while multi-start found `5.370σ`; in `D3` `with_priors_fixed_q0_delta`, single-start gave `5.402σ` lognormal / `4.651σ` sustained while multi-start found deeper `E_shock > 0` minima at `4.720σ` / `3.615σ`).
+4. **Both heating-excess shapes evaluated:** Table below compares the **original v1 `lognormal` pulse** (amplitude scaled by constant $\dot{q}_{\mathrm{base}}(0.35\,\mathrm{d})$) against a **smoothed sustained `2x` plateau (`sustained_box`)** over `[0.1, 1.0] d` using $w(t) = \sigma(\ln(t/0.1)/\epsilon)\sigma(\ln(1.0/t)/\epsilon)$ with $\epsilon = 0.08$, scaled by $\dot{q}_{\mathrm{base}}(t)$ and weighted by $f_{\mathrm{ff}}(t)$ ($\ge 0.9998$ across $0.1\text{--}1.0\,\mathrm{d}$).
+
+Total-heating ratio $\dot{q}_{\mathrm{tot}}(t)/\dot{q}_{\mathrm{base}}(t)$ at $A_{\mathrm{SHE}} = 1.0$ ($M_r = 0.02\,M_\odot$, $v_r = 0.12c$, $\dot{q}_0 = 1.0$, $\delta = 1.3$):
+
+| Profile | `0.05 d` | `0.10 d` | `0.20 d` | `0.35 d` | `0.60 d` | `1.00 d` | `2.00 d` |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `sustained_box` (posed `0.1–1 d` `2x`) | `1.0002` | `1.5000` | `1.9998` | `2.0000` | `1.9982` | `1.4999` | `1.0002` |
+| `lognormal` (original v1 pulse) | `1.0001` | `1.0135` | `1.2782` | `2.0001` | `2.2829` | `1.6648` | `1.0751` |
+
+All Fisher correlation matrices are strictly positive definite (`min_eig >= 1.434e-4`), centered finite-difference steps pass convergence verification (`fd_step_rel_diff <= 2.502e-6`; control `A` `4.625e-8` sustained / `3.940e-8` lognormal), and all `least_squares` profile optimizers converge (`all_conv = True`).
+
+### 4.1a Primary Phase Diagram: Smoothed Sustained $2\times$ Excess (`0.1–1.0 d`, Consistent Priors + Free $\dot{q}_0, \delta$)
 
 | Scenario | Free Params / Priors | $\mathrm{SNR}_{\mathrm{fixed}}$ | $\mathrm{SNR}_{\mathrm{marg}}$ | VIF | Profile $\sigma$ | $\ln B_{10}$ | Min $A_{\mathrm{SHE}}$ ($3\sigma$) |
 |---|---|---:|---:|---:|---:|---:|---:|
-| `A_fixed_M_v_k_1D_bol` | Fixed $M,v,\kappa$, 1D bol | `10.161` | `10.161` | `1.00` | **`10.161`** | `+47.921` | `0.295` |
-| `B1_free_Mvk_1D_bol` | Free $(M_r,v_r,\kappa_r)$, 1D bol | `10.161` | `5.551` | `3.35` | **`7.026`** | `+21.587` | `0.540` |
-| `B2_free_Mvk_1D_grizJHK` | Free $(M_r,v_r,\kappa_r)$, 1D `grizJHK` | `44.593` | `14.184` | `9.88` | **`18.356`** | `+164.437` | `0.212` |
-| `C1_2comp_early_0p1d` | 2-comp free, $\theta=30^\circ$, $t_0=0.1\,\mathrm{d}$ | `15.523` | `0.953` | `265.3` | **`1.122`** | `-0.706` | `3.148` |
-| `C2_2comp_AT2017gfo` | 2-comp free, $\theta=30^\circ$, $t_0=0.45\,\mathrm{d}$ | `15.522` | `0.643` | `583.5` | **`0.724`** | `-0.679` | `4.669` |
-| `C3_2comp_AT2023vfi` | 2-comp free, $\theta=30^\circ$, $t_0=1.2\,\mathrm{d}$ | `13.557` | `0.264` | `2629.9` | **`0.292`** | `-0.011` | `11.349` |
-| `C4_2comp_equatorial_80deg` | 2-comp free, $\theta=80^\circ$, $t_0=0.1\,\mathrm{d}$ | `19.960` | `2.307` | `74.9` | **`2.779`** | `+1.641` | `1.301` |
-| `D1_full_3D_shock_opacity` | +shock, $\theta$, $\phi_{3D}$, $\kappa_{\mathrm{SHE}}$, $0.10\,\mathrm{mag}$ | `15.523` | `0.768` | `408.6` | **`0.687`** | `-0.884` | `3.906` |
-| `D2_full_3D_0p20mag_floor` | Same + `0.20 mag` nuclear floor | `7.761` | `0.427` | `331.0` | **`0.343`** | `-0.473` | `7.032` |
-| `D3_equatorial_0p05mag` | $\theta=80^\circ$ + full + `0.05 mag` | `39.921` | `3.565` | `125.4` | **`4.575`** | `+7.812` | `0.841` |
+| `A_fixed_M_v_k_1D_bol` | Fixed $M,v,\kappa,\dot{q}_0,\delta$, 1D bol | `11.936` | `11.936` | `1.0` | **`11.936`** | `+67.371` | `0.251` |
+| `B1_free_Mvk_1D_bol` | Free $(M_r,v_r,\kappa_r,\dot{q}_0,\delta)$, 1D bol | `11.936` | `2.466` | `23.4` | **`3.754`** | `+4.761` | `1.216` |
+| `B2_free_Mvk_1D_grizJHK` | Free $(M_r,v_r,\kappa_r,\dot{q}_0,\delta)$, 1D `grizJHK` | `45.938` | `7.775` | `34.9` | **`13.055`** | `+81.777` | `0.386` |
+| `C1_2comp_early_0p1d` | 2-comp + $(\dot{q}_0,\delta)$, $\theta=30^\circ$, $t_0=0.1\,\mathrm{d}$ | `14.705` | `0.546` | `726.5` | **`0.642`** | `-0.572` | `5.499` |
+| `C2_2comp_AT2017gfo` | 2-comp + $(\dot{q}_0,\delta)$, $\theta=30^\circ$, $t_0=0.45\,\mathrm{d}$ | `14.688` | `0.402` | `1334.7` | **`0.439`** | `-0.376` | `7.462` |
+| `C3_2comp_AT2023vfi` | 2-comp + $(\dot{q}_0,\delta)$, $\theta=30^\circ$, $t_0=1.2\,\mathrm{d}$ | `12.825` | `0.238` | `2895.7` | **`0.268`** | `+0.036` | `12.588` |
+| `C4_2comp_equatorial_80deg` | 2-comp + $(\dot{q}_0,\delta)$, $\theta=80^\circ$, $t_0=0.1\,\mathrm{d}$ | `19.152` | `1.250` | `234.7` | **`1.434`** | `-0.578` | `2.400` |
+| `D1_full_3D_shock_opacity` | +shock, $\theta$, $\phi_{3D}$, $\kappa_{\mathrm{SHE}}$, $\dot{q}_0$, $\delta$, `0.10 mag` | `14.705` | `0.465` | `998.8` | **`0.542`** | `-0.472` | `6.447` |
+| `D2_full_3D_0p20mag_floor` | Same + `0.20 mag` nuclear floor | `7.353` | `0.281` | `683.2` | **`0.322`** | `-0.063` | `10.665` |
+| `D3_equatorial_0p05mag` | $\theta=80^\circ$ + full + $\dot{q}_0$, $\delta$ + `0.05 mag` | `38.305` | `1.834` | `436.4` | **`2.218`** | `+0.470` | `1.636` |
 
-**Direct confirmation of the symbolic null vector:** In `C1–C3`, the marginalized posterior correlations lock almost exactly onto $\mathbf{n} = (-1, 0, +1, +1)^\top$: $\rho(A_{\mathrm{SHE}}, M_r) = -0.9816$ (`C1`), `-0.9911` (`C2`), `-0.9978` (`C3`), and $\rho(A_{\mathrm{SHE}}, \kappa_r) = +0.9920$ (`C1`), `+0.9964` (`C2`), `+0.9993` (`C3`). Correspondingly, the actinide-only best fit in `C1` shifts $M_r$ upward ($0.020 \to 0.02382\,M_\odot$) and $\kappa_r$ downward ($10.0 \to 8.319\,\mathrm{cm^2\,g^{-1}}$), absorbing the $2\times$ bump. (In `D1–D3`, `corr(A_she, k_she_shift) = 0.0` exactly because `k_she_shift` is strictly collinear with $\ln \kappa_r$ once $\kappa_r$ is unconstrained.)
+*(Accounting for truncation of the flat prior $A_{\mathrm{SHE}} \in [0, 10]$ at $A \ge 0$ lowers `ln B10` slightly where $\sigma_{A,\mathrm{marg}}$ is large — e.g., `C1: -0.918`, `C3: -0.461`, `D1: -0.859`, `D2: -0.566`, `D3: +0.436`; all stored in `laplace_ln_B10_truncated_A_0_10`.)*
 
-### 4.2 Heating-Ratio Sweep Across Literature Models (Full Nuisance, $0.1\text{--}45\,\mathrm{d}$, $0.10\,\mathrm{mag}$)
+### 4.1b Parallel Phase Diagram: Original Lognormal Pulse ($t_{\mathrm{SHE}} = 0.35\,\mathrm{d}$, Consistent Priors + Free $\dot{q}_0, \delta$)
 
-| Literature Benchmark | $A_{\mathrm{SHE}}$ | Polar $30^\circ$ ($\sigma$ / $\ln B_{10}$) | Equatorial $80^\circ$ ($\sigma$ / $\ln B_{10}$) |
-|---|---:|---:|---:|
-| `2611.36702` ensemble (`+35%`) | `0.35` | `0.263` / `-1.222` | `0.806` / `-1.905` |
-| Posed PC-005338 (`2x`) | `1.00` | `0.687` / `-0.884` | `2.288` / `+0.542` |
-| `2304.02125` HFB `Z=all/Z<104` (`3.2x`) | `2.20` | `1.297` / `-0.124` | `4.678` / `+9.198` |
-| `2304.02125` HFB/FRDM (`9.8x`) | `8.80` | `4.156` / `+8.636` | `9.367` / `+43.604` |
+| Scenario | $\mathrm{SNR}_{\mathrm{fixed}}$ | $\mathrm{SNR}_{\mathrm{marg}}$ | VIF | Profile $\sigma$ | $\ln B_{10}$ | Min $A_{\mathrm{SHE}}$ ($3\sigma$) |
+|---|---:|---:|---:|---:|---:|---:|
+| `A_fixed_M_v_k_1D_bol` | `10.161` | `10.161` | `1.0` | **`10.161`** | `+47.921` | `0.295` |
+| `B1_free_Mvk_1D_bol` | `10.161` | `2.253` | `20.3` | **`3.389`** | `+3.546` | `1.332` |
+| `B2_free_Mvk_1D_grizJHK` | `44.593` | `8.079` | `30.5` | **`15.054`** | `+109.833` | `0.371` |
+| `C1_2comp_early_0p1d` | `15.523` | `0.606` | `656.1` | **`0.715`** | `-0.627` | `4.950` |
+| `C2_2comp_AT2017gfo` | `15.522` | `0.431` | `1299.2` | **`0.475`** | `-0.428` | `6.967` |
+| `C3_2comp_AT2023vfi` | `13.557` | `0.244` | `3084.2` | **`0.272`** | `+0.037` | `12.290` |
+| `C4_2comp_equatorial_80deg` | `19.960` | `1.364` | `214.0` | **`1.563`** | `-0.473` | `2.199` |
+| `D1_full_3D_shock_opacity` | `15.523` | `0.565` | `754.7` | **`0.666`** | `-0.591` | `5.309` |
+| `D2_full_3D_0p20mag_floor` | `7.761` | `0.329` | `557.2` | **`0.381`** | `-0.199` | `9.124` |
+| `D3_equatorial_0p05mag` | `39.921` | `2.263` | `311.3` | **`2.734`** | `+1.536` | `1.326` |
+
+**Direct confirmation of the symbolic null vector and background-heating degeneracy:** In `C1–C3`, posterior correlations remain tightly coupled to both the exact null direction $(M_r, \kappa_r, \dot{q}_0)$ and the decay slope $\delta$:
+- `sustained_box`: $\rho(A_{\mathrm{SHE}}, M_r) = -0.771$ (`C1`), `-0.845` (`C2`), `-0.944` (`C3`); $\rho(A_{\mathrm{SHE}}, \kappa_r) = +0.779$, `+0.851`, `+0.946`; $\rho(A_{\mathrm{SHE}}, \delta) = +0.737$, `+0.705`, `+0.055`; $\rho(A_{\mathrm{SHE}}, \dot{q}_0) = -0.325$ to $-0.381$. In `D3`, $\rho(A_{\mathrm{SHE}}, \delta) = +0.680$ and $\rho(A_{\mathrm{SHE}}, E_{\mathrm{shock}}) = -0.495$ dominate the loss from $3.615\sigma \to 2.218\sigma$ when $(\dot{q}_0, \delta)$ are freed (`q0: 1.0 -> 1.115`, `delta: 1.3 -> 1.252`, `E_shock: 0 -> 1.85e46 erg`, `M_r: 0.020 -> 0.0243`, `k_r: 10.0 -> 8.952`, `theta: 80.0 -> 85.8 deg`).
+- `lognormal`: $\rho(A_{\mathrm{SHE}}, M_r) = -0.760$ (`C1`), `-0.840` (`C2`), `-0.948` (`C3`); $\rho(A_{\mathrm{SHE}}, \kappa_r) = +0.764$, `+0.845`, `+0.949`; $\rho(A_{\mathrm{SHE}}, \delta) = +0.750$, `+0.736`, `+0.047`; `D3` shifts `q0: 1.0 -> 1.114`, `delta: 1.3 -> 1.235`, `E_shock: 0 -> 7.38e45 erg`, `theta: 80.0 -> 84.9 deg`.
+- In `D1–D3`, `corr(A_she, k_she_shift) = 0.0` exactly because `k_she_shift` is strictly collinear with $\ln\kappa_r$ once $\kappa_r$ is unconstrained.
+
+### 4.1c Ablation: Isolating Priors, Free $(\dot{q}_0, \delta)$, and Heating-Excess Shape ($A_{\mathrm{SHE}} = 1.0$)
+
+All entries below use deterministic 7-start optimization (`ablation_priors_q0_delta_and_shape` in JSON):
+
+| Shape | Case | No priors, fixed $\dot{q}_0,\delta$ ($\sigma$ / $\ln B_{10}$) | With priors, fixed $\dot{q}_0,\delta$ ($\sigma$ / $\ln B_{10}$) | With priors + free $\dot{q}_0,\delta$ ($\sigma$ / $\ln B_{10}$) |
+|---|---|---:|---:|---:|
+| `lognormal` | `C1` polar `0.10 mag` | `1.122` / `-0.706` | `1.122` / `-0.706` | `0.715` / `-0.627` |
+| `lognormal` | `C4` eq `0.10 mag` | `2.779` / `+1.641` | `2.779` / `+1.641` | `1.563` / `-0.473` |
+| `lognormal` | `D1` polar `0.10 mag` | `0.687` / `-0.884` | `0.903` / `-0.712` | `0.666` / `-0.591` |
+| `lognormal` | `D2` polar `0.20 mag` | `0.343` / `-0.473` | `0.499` / `-0.407` | `0.381` / `-0.199` |
+| `lognormal` | `D3` eq `0.05 mag` | `4.575` / `+7.812` | `4.720` / `+8.483` | **`2.734` / `+1.536`** |
+| `sustained_box` | `C1` polar `0.10 mag` | `0.993` / `-0.720` | `0.993` / `-0.720` | `0.642` / `-0.572` |
+| `sustained_box` | `C4` eq `0.10 mag` | `2.410` / `+0.823` | `2.410` / `+0.823` | `1.434` / `-0.578` |
+| `sustained_box` | `D1` polar `0.10 mag` | `0.494` / `-0.786` | `0.721` / `-0.648` | `0.542` / `-0.472` |
+| `sustained_box` | `D2` polar `0.20 mag` | `0.247` / `-0.336` | `0.419` / `-0.279` | `0.322` / `-0.063` |
+| `sustained_box` | `D3` eq `0.05 mag` | `3.383` / `+3.328` | `3.615` / `+4.139` | **`2.218` / `+0.470`** |
+
+*(Comparison with single-start reviewer rerun: single-start from `p0_base` reproduces `D1 = 1.039σ`, `D3 = 5.402σ` [`lognormal`, with priors] and `D3 = 4.651σ` [`sustained_box`, with priors, `eps = 0.08`]; deterministic 7-start optimization finds slightly deeper `E_shock > 0` minima at `D1 = 0.903σ`, `D3 = 4.720σ` [`lognormal`] and `D3 = 3.615σ` [`sustained_box`].)*
+
+### 4.2 Heating-Ratio Sweep Across Literature Models (Full Nuisance + Free $\dot{q}_0, \delta$, $0.1\text{--}45\,\mathrm{d}$)
+
+**Primary: `sustained_box` (`0.1–1.0 d` smoothed plateau)**
+
+| Literature Benchmark | $A_{\mathrm{SHE}}$ | Polar $30^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.05 mag` ($\sigma$ / $\ln B_{10}$) |
+|---|---:|---:|---:|---:|
+| `2611.36702` ensemble (`+35%`) | `0.35` | `0.204` / `-0.760` | `0.470` / `-1.504` | `0.862` / `-1.833` |
+| Posed PC-005338 (`2x`) | `1.00` | `0.542` / `-0.472` | `1.255` / `-0.694` | `2.218` / `+0.470` |
+| `2304.02125` HFB `Z=all/Z<104` (`3.2x`) | `2.20` | `1.161` / `+0.138` | `2.721` / `+2.331` | **`4.552` / `+8.549`** |
+| `2304.02125` HFB/FRDM (`9.8x`) | `8.80` | **`4.917` / `+12.089`** | **`6.485` / `+20.997`** | **`11.239` / `+62.713`** |
+
+**Parallel: original `lognormal` pulse ($t_{\mathrm{SHE}} = 0.35\,\mathrm{d}$)**
+
+| Literature Benchmark | $A_{\mathrm{SHE}}$ | Polar $30^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.10 mag` ($\sigma$ / $\ln B_{10}$) | Eq $80^\circ$, `0.05 mag` ($\sigma$ / $\ln B_{10}$) |
+|---|---:|---:|---:|---:|
+| `2611.36702` ensemble (`+35%`) | `0.35` | `0.253` / `-0.962` | `0.580` / `-1.659` | `1.074` / `-1.856` |
+| Posed PC-005338 (`2x`) | `1.00` | `0.666` / `-0.591` | `1.508` / `-0.515` | `2.734` / `+1.536` |
+| `2304.02125` HFB `Z=all/Z<104` (`3.2x`) | `2.20` | `1.376` / `+0.273` | **`3.023` / `+3.086`** | **`5.287` / `+12.026`** |
+| `2304.02125` HFB/FRDM (`9.8x`) | `8.80` | **`5.370` / `+14.417`** | **`8.799` / `+38.543`** | **`15.990` / `+127.235`** |
 
 Note that `2611.36702` (30-tracer GR$\nu$RMHD disk ensemble, $\langle Y_e \rangle = 0.247$) reports only a `1.4451x` max-to-min peak bolometric spread across 7 mass models (`HFB27 = 1.552e40`, `HFB31 = 1.074e40 erg s^-1`), sharply below single-trajectory extremes (`2304.02125`).
 
@@ -159,6 +253,6 @@ Computed in [`submission/audit_she_nuclear_tables.py`](submission/audit_she_nucl
 
 Run `./verify.sh` (deterministic, zero RNG, `PYTHONDONTWRITEBYTECODE=1`, single-core CPU):
 - Recomputes all four JSON data bundles in `data/`.
-- Runs `submission/tamper_suite.py` (**`18/18`** synthetic corruptions rejected).
+- Runs `submission/tamper_suite.py` (**`21/21`** synthetic corruptions rejected, including three revision-1 regression checks for Saha `3.98` lower-bound/truncation, `sustained_box` `2x` plateau, and `q0` prior inclusion in the profile likelihood).
 - Verifies SHA-256 hashes and byte counts of every tracked file against `manifest.json`.
 - Confirms `PYC_COUNT=0`.

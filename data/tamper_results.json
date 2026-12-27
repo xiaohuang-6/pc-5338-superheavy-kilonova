@@ -1,6 +1,6 @@
 {
   "baseline_pass": true,
-  "rejected": 18,
+  "rejected": 21,
   "results": [
     {
       "reason": "X_HFB_7p5h mismatch",
@@ -91,8 +91,23 @@
       "reason": "null rescaling residual exploded",
       "rejected": true,
       "test": "explode_null_rescaling"
+    },
+    {
+      "reason": "Saha 0.1 d 20,000 K V+ lower bound corrupted",
+      "rejected": true,
+      "test": "stale_saha_3p298_mean_charge"
+    },
+    {
+      "reason": "sustained_box 2x plateau corrupted",
+      "rejected": true,
+      "test": "corrupt_sustained_2x_plateau"
+    },
+    {
+      "reason": "q0/delta priors missing from profile in D1_full_3D_shock_opacity_0p10mag",
+      "rejected": true,
+      "test": "drop_q0_prior_in_profile"
     }
   ],
   "schema": "pc-5338-tamper-results/1",
-  "total_tests": 18
+  "total_tests": 21
 }

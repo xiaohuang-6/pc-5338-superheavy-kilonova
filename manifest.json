@@ -6,8 +6,8 @@
       "sha256": "ef336c922a6cf7321a54f77f43b21ab44b71c44a4aaaaad4225e8686102ea29d"
     },
     "README.md": {
-      "bytes": 3653,
-      "sha256": "26b09c4cfc3ff550d39c6cb68c8692e5f792bd00717c35b30d5fa588a537ded6"
+      "bytes": 4291,
+      "sha256": "4d1fdcfc01db97ec60e0a5da6fb1c55aca313868d54a3020b132d30a31331c19"
     },
     "data/analytic_identifiability.json": {
       "bytes": 17635,
@@ -18,24 +18,24 @@
       "sha256": "dfb091e32ac5cc38f7af44cf6aa3cce4872a3aa9160fd71987fad87c173c7fe8"
     },
     "data/relativistic_she_opacity.json": {
-      "bytes": 10801,
-      "sha256": "0a0c132bae00ef32bfa3a42888048fb9f817c4a6c8191b7000ef9de5c1e8c724"
+      "bytes": 11357,
+      "sha256": "0ca600c716d9694aea9ef120f3879f4da9f50326f2be38914775bd9eb7d3b173"
     },
     "data/rt_fisher_bayesian.json": {
-      "bytes": 16893,
-      "sha256": "55ee16d4015e45cd09c3d5998e5233482d6e0e23102ebf604eb3fca5302a80fc"
+      "bytes": 51789,
+      "sha256": "2b3fca2ffad34eec61b29186cc82c8946664f61d146c1090c8bafbf22e1bc707"
     },
     "data/tamper_results.json": {
-      "bytes": 2473,
-      "sha256": "87ea93d60e42fe804b88f424744a6d087cfe860f8bbd085fae8e9ebd8517c046"
+      "bytes": 2925,
+      "sha256": "a22d4ca037b6202616bd3954df8a2665b1d15a926578c309e186f8d7ed72ea2c"
     },
     "log.md": {
-      "bytes": 3027,
-      "sha256": "e743e3dd0cf50189c32e3483b6c778a073e2ffb62a0465aafed9e5b304329a76"
+      "bytes": 5328,
+      "sha256": "a2e577b63f8ad47c0b86f057bb7ab5f1fa46c1c681b84a509a21b4ed9dc71145"
     },
     "proof.md": {
-      "bytes": 24202,
-      "sha256": "fdf2cc627eca86cbe16527392304309e5b0548e5057090e48460ad2af7882eb9"
+      "bytes": 36428,
+      "sha256": "0d5d0da49c1e356b3c07cb74d4be0370b21d524158e190456562633ad7d78f4c"
     },
     "submission/audit_she_nuclear_tables.py": {
       "bytes": 33469,
@@ -50,20 +50,20 @@
       "sha256": "228f7dc2d062d31db7da4b05de1f2828664dd2e7d3a8f3cde045dd8fb8f3ff21"
     },
     "submission/kilonova_rt_fisher_bayesian.py": {
-      "bytes": 28664,
-      "sha256": "b26381cc1d82abb7d2402c658c68b0e5e33c64e9d5a7ad870dd63c18df5dea41"
+      "bytes": 39799,
+      "sha256": "6fbbbc26c822aad7b81278f56edcefed8c9bf9d40f0b9cfa40da7feb25f1c4aa"
     },
     "submission/relativistic_she_opacity_analysis.py": {
-      "bytes": 12753,
-      "sha256": "7a5f9134c93f61b0c58adadfb2a0de564f9e69c634e7052a288adeccc190b44b"
+      "bytes": 13734,
+      "sha256": "304260eb2dcbbddd9132e7bcd06c433b64a8ca577b797565b8d2750efd2491c1"
     },
     "submission/tamper_suite.py": {
-      "bytes": 9597,
-      "sha256": "b8b8b20bd2a3d2a9d46006a8b533795ed8e19a062a5790ca2d1406e523c440ab"
+      "bytes": 11820,
+      "sha256": "f85e450944d3895abfcb50ae6b29f9c8e4191e1029a2754b602fe29144e821f3"
     },
     "trace/events.jsonl": {
-      "bytes": 3764,
-      "sha256": "5fb81eda826c18d89abd83967fa45be9c62057ab48e597e9524762ab8fb7965b"
+      "bytes": 6188,
+      "sha256": "82b54e00b06ab5d63ce8ac93a8b09d34515248cac74982b07d593089002dd062"
     },
     "verify.sh": {
       "bytes": 1264,

@@ -67,6 +67,7 @@
       "t_d": 1.0
     }
   ],
+  "early_time_saha_note": "Illustrative 5-bin LTE Saha balance (explicit I-IV plus a single lumped V+ bin of charge weight 4; verbatim Rf III/IV IPs from 2109.13716 and non-verbatim Rf I/II estimates 6.0 and 14.4 eV). Rf III dominates at 0.3 d (10,000 K: 91.4%) and 0.5 d (7,500 K: 98.5%); Rf IV dominates at 0.2 d (12,000 K: 73.8%) and 0.1 d (15,000 K: 90.1%); at (0.1 d, 20,000 K), 98.0% lies in the lumped V+ bin, so mean_stage_charge = 3.98 is a lower bound and cannot resolve stages above V (e.g., up to XI) without higher Rf ionization potentials.",
   "opacity_bracket_and_mixing": {
     "deprince_2412_16688_nonlinearity_warning": {
       "dyn_ejecta_HFR_cm2_g": 5.42,

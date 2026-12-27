@@ -9,7 +9,7 @@ All energy levels and ionization potentials are transcribed verbatim from:
   - 1804.08244 (Lackenby, Dzuba & Flambaum 2018; Table II)
   - 1902.06819 (Lackenby, Dzuba & Flambaum 2019; Tables I-II & text)
   - 2412.16688 (Deprince et al. 2024; Ca-Lr HFR opacity summary)
-  - 2304.05810 (Banerjee et al. 2023; early-time t < 1 d ionization states V-XI)
+  - 2304.05810 (Banerjee et al. 2023; early-time t < 1 d ionization states up to XI for Z <= 88)
 """
 from __future__ import annotations
 
@@ -103,7 +103,12 @@ RF_IPS_EV = [
 
 
 def saha_stages(T_K: float, rho_g_cm3: float, mean_A: float = 130.0) -> dict:
-    """Solve LTE Saha balance for Rf (stages I-V) using electron density from bulk ejecta."""
+    """Solve LTE Saha balance for Rf using explicit stages I-IV and a single lumped V+ bin (charge weight 4).
+
+    Because all stages >= V are lumped into frac_V_plus with weight 4, mean_stage_charge
+    is a lower bound whenever frac_V_plus is appreciably nonzero; this calculation cannot
+    resolve how V+ distributes among stages V, VI, ..., XI without higher Rf ionization potentials.
+    """
     # Bulk electron density approximation: n_e ~ <Z_ion> * rho / (mean_A * m_u)
     n_ion_tot = rho_g_cm3 / (mean_A * M_U_G)
     lam_db = H_CGS / math.sqrt(2.0 * math.pi * M_E_G * K_B_CGS * T_K)
@@ -248,6 +253,14 @@ def main() -> None:
             "Db_I_1804_08244_CIPT": db1_ip_ev,
         },
         "early_time_saha_Rf_M005_v01": saha_rows,
+        "early_time_saha_note": (
+            "Illustrative 5-bin LTE Saha balance (explicit I-IV plus a single lumped V+ bin of charge weight 4; "
+            "verbatim Rf III/IV IPs from 2109.13716 and non-verbatim Rf I/II estimates 6.0 and 14.4 eV). "
+            "Rf III dominates at 0.3 d (10,000 K: 91.4%) and 0.5 d (7,500 K: 98.5%); Rf IV dominates at "
+            "0.2 d (12,000 K: 73.8%) and 0.1 d (15,000 K: 90.1%); at (0.1 d, 20,000 K), 98.0% lies in the "
+            "lumped V+ bin, so mean_stage_charge = 3.98 is a lower bound and cannot resolve stages above V "
+            "(e.g., up to XI) without higher Rf ionization potentials."
+        ),
         "opacity_bracket_and_mixing": opacity_bracket_analysis(),
     }
 

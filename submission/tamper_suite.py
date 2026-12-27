@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-18 independent tamper/invariant tests for PC-005338 submission outputs.
+21 independent tamper/invariant tests for PC-005338 submission outputs.
 Every positive baseline check passes and every synthetic corruption is rejected.
 """
 from __future__ import annotations
@@ -79,6 +79,16 @@ def validate_opacity(op: dict) -> list[str]:
     nl = op["opacity_bracket_and_mixing"]["deprince_2412_16688_nonlinearity_warning"]
     if nl["ratio_true_over_naive"] < 5.0:
         errs.append("Deprince 2024 nonlinearity ratio corrupted")
+    # Revision-1 Saha honesty checks: 0.1 d / 20,000 K is 3.98 (lower bound, V+ bin > 0.9),
+    # and 0.3 d / 0.5 d are dominated by Rf III.
+    if s0["mean_stage_charge"] < 3.95 or s0["frac_V_plus"] < 0.90:
+        errs.append("Saha 0.1 d 20,000 K V+ lower bound corrupted")
+    s_0p3 = op["early_time_saha_Rf_M005_v01"][3]
+    s_0p5 = op["early_time_saha_Rf_M005_v01"][4]
+    if s_0p3["frac_III"] < 0.90 or s_0p5["frac_III"] < 0.95:
+        errs.append("Saha 0.3-0.5 d Rf III dominance corrupted")
+    if "lumped V+ bin" not in op.get("early_time_saha_note", ""):
+        errs.append("Saha V+ truncation note missing")
     return errs
 
 
@@ -100,6 +110,23 @@ def validate_rt(rt: dict) -> list[str]:
     # Null rescaling residual must be small-to-moderate (< 0.5)
     if rt["exact_null_rescaling_check"]["max_rel_diff_L_due_to_thermalization_break"] >= 0.5:
         errs.append("null rescaling residual exploded")
+    # Revision-1 sustained 2x heating-ratio plateau check across interior of 0.1-1.0 d
+    hp = rt["heating_ratio_profiles"]["sustained_box"]
+    rmap = dict(zip(hp["t_d"], hp["total_heating_ratio_A1"]))
+    if not (1.95 <= rmap[0.2] <= 2.05 and 1.95 <= rmap[0.35] <= 2.05 and 1.95 <= rmap[0.6] <= 2.05):
+        errs.append("sustained_box 2x plateau corrupted")
+    # Revision-1 prior/background-heating consistency across B1..D3
+    for s in rt["scenarios"]:
+        if s["id"] == "A_fixed_M_v_k_1D_bol":
+            continue
+        pb = s["profile_and_bayes"]
+        fp = s["fisher"]["free_params"]
+        if "q0" not in fp or "delta" not in fp:
+            errs.append(f"q0/delta missing from Fisher in {s['id']}")
+        if "q0" not in pb["priors_applied"] or "delta" not in pb["priors_applied"]:
+            errs.append(f"q0/delta priors missing from profile in {s['id']}")
+        if abs((pb["data_chi2_at_H0_MAP"] + pb["prior_chi2_at_H0_MAP"]) - pb["delta_chi2_H1_vs_H0"]) > 0.01:
+            errs.append(f"chi2 decomposition mismatch in {s['id']}")
     return errs
 
 
@@ -151,6 +178,12 @@ def main() -> None:
         d = copy.deepcopy(rt); d["scenarios"][3]["fisher"]["snr_marg"] = 999.0; return validate_rt(d)
     def t18():
         d = copy.deepcopy(rt); d["exact_null_rescaling_check"]["max_rel_diff_L_due_to_thermalization_break"] = 0.9; return validate_rt(d)
+    def t19():
+        d = copy.deepcopy(op); d["early_time_saha_Rf_M005_v01"][0]["mean_stage_charge"] = 3.298; return validate_opacity(d)
+    def t20():
+        d = copy.deepcopy(rt); d["heating_ratio_profiles"]["sustained_box"]["total_heating_ratio_A1"][3] = 2.28; return validate_rt(d)
+    def t21():
+        d = copy.deepcopy(rt); d["scenarios"][7]["profile_and_bayes"]["priors_applied"].pop("q0"); return validate_rt(d)
 
     names = [
         "corrupt_X_HFB_7p5h", "corrupt_fission_fraction", "mask_275Rf_hl_anomaly",
@@ -159,8 +192,9 @@ def main() -> None:
         "flip_null_vector_sign", "corrupt_kappa_cancel", "unphysical_therm_gt_1",
         "mask_RfIV_SO_enhancement", "invert_RfIV_7s_6d_order", "invert_Saha_trend",
         "non_PSD_fisher_corr", "snr_marg_gt_fixed", "explode_null_rescaling",
+        "stale_saha_3p298_mean_charge", "corrupt_sustained_2x_plateau", "drop_q0_prior_in_profile",
     ]
-    funcs = [t1, t2, t3, t4, t5, t6, t7, t8, t9, t10, t11, t12, t13, t14, t15, t16, t17, t18]
+    funcs = [t1, t2, t3, t4, t5, t6, t7, t8, t9, t10, t11, t12, t13, t14, t15, t16, t17, t18, t19, t20, t21]
     results = []
     rejected = 0
     for nm, fn in zip(names, funcs):
